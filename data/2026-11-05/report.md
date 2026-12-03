@@ -1,6 +1,6 @@
 # 2026-11-05 A股收盘复盘
 
-状态：partial；抓取时间：2026-11-28T06:01:03.037513+08:00
+状态：partial；抓取时间：2026-12-04T02:52:01.220247+08:00
 
 采集范围：historical_pools_candidate_prices_indices；采集状态：partial；研究状态：limited
 
