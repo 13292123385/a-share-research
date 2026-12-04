@@ -1,0 +1,1749 @@
+[
+  {
+    "path": "archive_inputs.json",
+    "records": 30,
+    "bytes": 3616493,
+    "sha256": "3df60a8f404bd4a3840fe5d5c5136e16281711083ba2019e4ee62784d5ec28e9",
+    "fields": [
+      "date",
+      "raw_json",
+      "rows",
+      "run_id",
+      "sha256"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "calendar_inputs.json",
+    "records": 31,
+    "bytes": 498,
+    "sha256": "e8f68d3ec365e9f411f80822e63ec87c23c131d036b6fde4ea7095e6ea6bc031",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/dated_theme_evidence.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/dated_theme_evidence.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/leader_prices.csv",
+    "records": 700,
+    "bytes": 242841,
+    "sha256": "eab50b784675e5d543e6b3999720820e822fdf7add685560a34d664ed00ab0e7",
+    "fields": [
+      "attempted_at",
+      "code",
+      "entry_price",
+      "execution_verified",
+      "missing_reason",
+      "observation_date",
+      "origin_run",
+      "price",
+      "reused_from_prior_run",
+      "status",
+      "volume_unit"
+    ],
+    "missing_fields": {
+      "entry_price": 700,
+      "missing_reason": 664,
+      "origin_run": 43,
+      "price": 36,
+      "reused_from_prior_run": 43
+    },
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [
+      "20261203T203904-f08cdcdfc57e45cf923f9dbb0b579f5a"
+    ],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/leader_prices.json",
+    "records": 700,
+    "bytes": 440869,
+    "sha256": "2b078932770c7e11fdace094ebef8e76ce1853316790824b56262b3c99a0ae60",
+    "fields": [
+      "attempted_at",
+      "code",
+      "entry_price",
+      "execution_verified",
+      "missing_reason",
+      "observation_date",
+      "origin_run",
+      "price",
+      "reused_from_prior_run",
+      "status",
+      "volume_unit"
+    ],
+    "missing_fields": {
+      "entry_price": 700,
+      "missing_reason": 664,
+      "origin_run": 43,
+      "price": 36,
+      "reused_from_prior_run": 43
+    },
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [
+      "20261203T203904-f08cdcdfc57e45cf923f9dbb0b579f5a"
+    ],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/leader_watch.csv",
+    "records": 37,
+    "bytes": 4653,
+    "sha256": "12c93a8a91447bef5026cd5436a51bf232c921e3c2bbdc266a6a68e71e40c047",
+    "fields": [
+      "candidate_basis",
+      "code",
+      "current_pool_status",
+      "entry_price",
+      "execution_verified",
+      "first_observed",
+      "last_confirmed_break_date",
+      "leader_confirmed",
+      "name",
+      "observation_date",
+      "sessions_after_break",
+      "theme_ids",
+      "theme_status"
+    ],
+    "missing_fields": {
+      "entry_price": 37,
+      "last_confirmed_break_date": 1,
+      "leader_confirmed": 37,
+      "sessions_after_break": 1
+    },
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/leader_watch.json",
+    "records": 37,
+    "bytes": 16708,
+    "sha256": "f8b663e6e1f0c89890310e1b9e1a8fd362e7d61fce2e1e5551f98f5635473fed",
+    "fields": [
+      "candidate_basis",
+      "code",
+      "current_pool_status",
+      "entry_price",
+      "execution_verified",
+      "first_observed",
+      "last_confirmed_break_date",
+      "leader_confirmed",
+      "name",
+      "observation_date",
+      "sessions_after_break",
+      "theme_ids",
+      "theme_status"
+    ],
+    "missing_fields": {
+      "entry_price": 37,
+      "last_confirmed_break_date": 1,
+      "leader_confirmed": 37,
+      "sessions_after_break": 1
+    },
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_catalog.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_catalog.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_coverage.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_coverage.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_history.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_history.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_lifecycle.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_lifecycle.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_members.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_members.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "implementation.json",
+    "records": 1,
+    "bytes": 656,
+    "sha256": "d58345ecdc5224e99cede4723cbc56724c2b7bd8206d9cf186bbfd7266ccf768",
+    "fields": [
+      "akshare",
+      "modules",
+      "price_budget",
+      "python",
+      "theme_budget"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "manual_inputs.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "raw/calendar.csv",
+    "records": 8797,
+    "bytes": 219940,
+    "sha256": "66017c2f2edb84cadd35813649a6c14179a618e97b9fb6919f3bd383a54df40f",
+    "fields": [
+      "trade_date"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/calendar.json",
+    "records": 8797,
+    "bytes": 466243,
+    "sha256": "552e6d424c049845be3d46eeddf0f82347140c35ba8c14ad9948831dff55d9aa",
+    "fields": [
+      "trade_date"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_000158.csv",
+    "records": 1,
+    "bytes": 131,
+    "sha256": "847c9a852d28492287bf7c68a80221b83d146575e4c48fdffba0db1a968f5c19",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_000158"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_000158.json",
+    "records": 1,
+    "bytes": 202,
+    "sha256": "a87b17ff6d1cee996883eb482ea8af1012225fbea73b7622ea738d04a4b4fe42",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_000158"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_000678.csv",
+    "records": 1,
+    "bytes": 130,
+    "sha256": "254ed984f0c4ba384200ed62d6b650bfa54df95343cd0550041ab275cb4cd229",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_000678"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_000678.json",
+    "records": 1,
+    "bytes": 201,
+    "sha256": "d8441181626e486c2f77f3d951621f7361e0516c2eec3a5ffb37101053abeada",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_000678"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_001219.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_001219"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_001219.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_001219"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002086.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002086"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002086.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002086"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002088.csv",
+    "records": 1,
+    "bytes": 132,
+    "sha256": "c7e98b91167163ca9873ad76d3b3edb5ad65b815e85e0c4dc508bdba37226a66",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002088"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002088.json",
+    "records": 1,
+    "bytes": 203,
+    "sha256": "9dc48e88e948241b2d90fceee07120b0bb73eb24464896b981062c2f157f7aeb",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002088"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002148.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002148"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002148.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002148"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002172.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002172"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002172.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002172"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002197.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002197"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002197.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002197"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002261.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002261"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002261.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002261"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002281.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002281"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002281.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002281"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002548.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002548"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002548.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002548"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002578.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002578"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002578.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002578"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002579.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002579"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002579.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002579"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002623.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002623"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002623.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002623"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002651.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002651"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002651.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002651"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002685.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002685"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002685.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002685"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002708.csv",
+    "records": 1,
+    "bytes": 132,
+    "sha256": "b4f698c212ced460eb0474642933d6fabf2ac2b8e0667682f3ad17353f2f5339",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002708"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002708.json",
+    "records": 1,
+    "bytes": 203,
+    "sha256": "99b4b6a465be0747c3d8d9027ef9008360e9475834b32f76d30d7949490c6a8e",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002708"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002724.csv",
+    "records": 1,
+    "bytes": 130,
+    "sha256": "e2cff24afe6911885cb19ed8b2b1f14735f4d50af2a0a6d49973dd9bb8dd99e2",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002724"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002724.json",
+    "records": 1,
+    "bytes": 201,
+    "sha256": "2485f400b809e9bf768c08ff9148cb34423afd6cb4c842804422d3f4a663d416",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002724"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002771.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002771"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002771.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002771"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002872.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002872"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_002872.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_002872"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_600261.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_600261"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_600261.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_600261"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_600327.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_600327"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_600327.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_600327"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_600814.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_600814"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_600814.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_600814"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_600838.csv",
+    "records": 1,
+    "bytes": 127,
+    "sha256": "c994098a20b39816b81ced2afcfbc6c8472b4ae0aba43ef3304926699920a2ad",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_600838"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_600838.json",
+    "records": 1,
+    "bytes": 198,
+    "sha256": "b8e3c170bde833e42590f746238b5ae5dc67575845ccb946c39de142bab9c523",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_600838"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_601599.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_601599"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_601599.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_601599"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603028.csv",
+    "records": 1,
+    "bytes": 124,
+    "sha256": "9624161931ce3a7073c50d6d7723ec08cb1ef00aadf1070a0df36a5928dd5854",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603028.json",
+    "records": 1,
+    "bytes": 195,
+    "sha256": "1b9f8c5bd84b13bdb4c957de414023a65a11055c4fbad5de51cda9c7d99074c1",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603030.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603030"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603030.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603030"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603278.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603278"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603278.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603278"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603324.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603324"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603324.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603324"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603366.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603366"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603366.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603366"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603373.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603373"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603373.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603373"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603381.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603381"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603381.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603381"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603528.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603528"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603528.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603528"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603608.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603608"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603608.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603608"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603706.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603706"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603706.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603706"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603960.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603960"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_603960.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_603960"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_605255.csv",
+    "records": 11,
+    "bytes": 892,
+    "sha256": "8b160ecb7361a41fd57bc7c6e180444455b0445c2d0e98e70ad1959df1cf74aa",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_605255"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/lifecycle_price_605255.json",
+    "records": 11,
+    "bytes": 2173,
+    "sha256": "d255f755f93e268a5cd72b6c72f725fbfb564888776c4ac4cb16112ec45f9896",
+    "fields": [
+      "amount",
+      "close",
+      "date",
+      "high",
+      "low",
+      "open",
+      "turnover",
+      "volume"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "lifecycle_price_605255"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "sources.json",
+    "records": 1,
+    "bytes": 28484,
+    "sha256": "3e2c210530548efad18715f61a38284e5b240d4dfed872891ffc87f9b61225ad",
+    "fields": [
+      "calendar",
+      "concept_catalog",
+      "concept_catalog_retry",
+      "dated_theme_evidence",
+      "lifecycle_price_000158",
+      "lifecycle_price_000678",
+      "lifecycle_price_001219",
+      "lifecycle_price_002086",
+      "lifecycle_price_002088",
+      "lifecycle_price_002148",
+      "lifecycle_price_002172",
+      "lifecycle_price_002197",
+      "lifecycle_price_002261",
+      "lifecycle_price_002281",
+      "lifecycle_price_002548",
+      "lifecycle_price_002578",
+      "lifecycle_price_002579",
+      "lifecycle_price_002623",
+      "lifecycle_price_002651",
+      "lifecycle_price_002685",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_002771",
+      "lifecycle_price_002872",
+      "lifecycle_price_600261",
+      "lifecycle_price_600327",
+      "lifecycle_price_600814",
+      "lifecycle_price_600838",
+      "lifecycle_price_601599",
+      "lifecycle_price_603028",
+      "lifecycle_price_603030",
+      "lifecycle_price_603278",
+      "lifecycle_price_603324",
+      "lifecycle_price_603366",
+      "lifecycle_price_603373",
+      "lifecycle_price_603381",
+      "lifecycle_price_603528",
+      "lifecycle_price_603608",
+      "lifecycle_price_603706",
+      "lifecycle_price_603960",
+      "lifecycle_price_605255"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "summary.json",
+    "records": 1,
+    "bytes": 655,
+    "sha256": "7ae21d2afcc5e4ab2193d1149bdc3eddf9987cc4f951868f98e0527b7c284804",
+    "fields": [
+      "dated_evidence_rows",
+      "evidence_scope",
+      "fetched_at",
+      "min_post_break_sessions",
+      "missing_archive_dates",
+      "missing_price_rows",
+      "note",
+      "price_budget",
+      "price_rows",
+      "run_id",
+      "schema_version",
+      "status",
+      "theme_budget",
+      "theme_status",
+      "trade_date",
+      "watch_count"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar",
+      "lifecycle_price_000158",
+      "lifecycle_price_605255",
+      "lifecycle_price_000678",
+      "lifecycle_price_002088",
+      "lifecycle_price_002708",
+      "lifecycle_price_002724",
+      "lifecycle_price_600838",
+      "lifecycle_price_603028"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  }
+]
