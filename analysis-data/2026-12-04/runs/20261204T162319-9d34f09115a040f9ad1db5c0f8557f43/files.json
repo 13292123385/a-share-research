@@ -1,0 +1,1948 @@
+[
+  {
+    "path": "analysis_inputs.json",
+    "records": 1,
+    "bytes": 10411568,
+    "sha256": "e71a0f0d42bc5bc2c64c0b2e3dc190bea23972ad4266e09c85ea44fba63d97f2",
+    "fields": [
+      "automation",
+      "baseline_date",
+      "config",
+      "days",
+      "market_coverage",
+      "observations",
+      "previous_cores",
+      "previous_state",
+      "price_coverage",
+      "price_eligible_codes",
+      "prices",
+      "review_coverage",
+      "selected_inputs"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "calendar_input.json",
+    "records": 1,
+    "bytes": 527985,
+    "sha256": "728d6cf17ba525fbae23dcd4ac0a16def803dfabb2fe1586db4b3d20474b0c17",
+    "fields": [
+      "raw_json",
+      "reused",
+      "sha256",
+      "source"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/core_prices.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/core_prices.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/historical_active_associations.csv",
+    "records": 11996,
+    "bytes": 5367463,
+    "sha256": "54051e44a634722ede2bb2d8dd430ec82aafaca9be68e9d4dd7addb7c8acdca1",
+    "fields": [
+      "code",
+      "coverage",
+      "execution_verified",
+      "fetched_at",
+      "mapping_kind",
+      "name",
+      "note",
+      "observation_date",
+      "source",
+      "source_price_used",
+      "source_sha256",
+      "source_url",
+      "theme_id",
+      "theme_name"
+    ],
+    "missing_fields": {
+      "fetched_at": 5956
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/historical_active_associations.json",
+    "records": 11996,
+    "bytes": 8942031,
+    "sha256": "54a56e61b31f58985bbdb66df41aa2ecf50aa7dd97e240b197016f679fea8c13",
+    "fields": [
+      "code",
+      "coverage",
+      "execution_verified",
+      "fetched_at",
+      "mapping_kind",
+      "name",
+      "note",
+      "observation_date",
+      "source",
+      "source_price_used",
+      "source_sha256",
+      "source_url",
+      "theme_id",
+      "theme_name"
+    ],
+    "missing_fields": {
+      "fetched_at": 5956
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/market_coverage.csv",
+    "records": 40,
+    "bytes": 2136,
+    "sha256": "a7f16fcec7277c4ecbfdf9602ac29b8cd343b0dd6a48b3d8ddf59244f643d4d4",
+    "fields": [
+      "all_market_verified",
+      "date",
+      "mainboard_quote_rows",
+      "market_code_coverage",
+      "market_quote_rows",
+      "status"
+    ],
+    "missing_fields": {
+      "all_market_verified": 10,
+      "market_code_coverage": 10
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/market_coverage.json",
+    "records": 40,
+    "bytes": 7552,
+    "sha256": "6442e6daa0777779495de690c484828c3454b35ad6ce99a2b69c7e8421274d41",
+    "fields": [
+      "all_market_verified",
+      "date",
+      "mainboard_quote_rows",
+      "market_code_coverage",
+      "market_quote_rows",
+      "status"
+    ],
+    "missing_fields": {
+      "all_market_verified": 10,
+      "market_code_coverage": 10
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/market_scan.csv",
+    "records": 73140,
+    "bytes": 16502179,
+    "sha256": "87a2ea250299faf3038bb180c301c39fe07fb85c63b6beceeaf84f17993deda8",
+    "fields": [
+      "adjustment",
+      "all_fields_independently_verified",
+      "amount",
+      "amount_unit",
+      "close",
+      "code",
+      "date",
+      "date_basis",
+      "high",
+      "low",
+      "name",
+      "open",
+      "pct_change",
+      "quote_timestamp",
+      "source_run_id",
+      "turnover_rate",
+      "turnover_unit",
+      "volume",
+      "volume_unit"
+    ],
+    "missing_fields": {
+      "quote_timestamp": 10,
+      "turnover_rate": 73140,
+      "turnover_unit": 73140,
+      "volume": 10
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/market_scan.json",
+    "records": 73140,
+    "bytes": 44514659,
+    "sha256": "35aa03650f19c2db5f2580b352589d08219e7e8cde7247c72f480838d4325500",
+    "fields": [
+      "adjustment",
+      "all_fields_independently_verified",
+      "amount",
+      "amount_unit",
+      "close",
+      "code",
+      "date",
+      "date_basis",
+      "high",
+      "low",
+      "name",
+      "open",
+      "pct_change",
+      "quote_timestamp",
+      "source_run_id",
+      "turnover_rate",
+      "turnover_unit",
+      "volume",
+      "volume_unit"
+    ],
+    "missing_fields": {
+      "quote_timestamp": 10,
+      "turnover_rate": 73140,
+      "turnover_unit": 73140,
+      "volume": 10
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/price_coverage.csv",
+    "records": 0,
+    "bytes": 11,
+    "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/price_coverage.json",
+    "records": 0,
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/review_coverage.csv",
+    "records": 40,
+    "bytes": 9187,
+    "sha256": "3b81e78c2a40d8c08231d6634b8aa1af7e33f88fbb392ca43444c25d73f2833b",
+    "fields": [
+      "date",
+      "error",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "error": 39,
+      "fetched_at": 23,
+      "mapping_scope": 1,
+      "original_fetched_at_unknown": 1,
+      "rows": 1,
+      "sha256": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/review_coverage.json",
+    "records": 40,
+    "bytes": 19201,
+    "sha256": "926cb0c4b37edb9cd004571e1f09fa11d1ff92d0fea6c0d0090d36b185fe682f",
+    "fields": [
+      "date",
+      "error",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "error": 39,
+      "fetched_at": 23,
+      "mapping_scope": 1,
+      "original_fetched_at_unknown": 1,
+      "rows": 1,
+      "sha256": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/stock_observations.csv",
+    "records": 5126,
+    "bytes": 4207390,
+    "sha256": "86278370c1661c71ece5586b66cb9f3c9e53778c76aa390da38bebc6a1b305f3",
+    "fields": [
+      "all_day_one_word",
+      "broken_at_close",
+      "business_verified",
+      "closed_limit_up",
+      "code",
+      "date",
+      "execution_verified",
+      "fetched_at",
+      "first_seal",
+      "height",
+      "historical_point_in_time_verified",
+      "mapping_confidence",
+      "name",
+      "one_word_basis",
+      "published_one_word_label",
+      "raw_reason",
+      "reason_asof",
+      "source_sha256",
+      "source_url",
+      "theme_association_evidence",
+      "theme_ids"
+    ],
+    "missing_fields": {
+      "all_day_one_word": 3085,
+      "fetched_at": 2668,
+      "first_seal": 1754,
+      "height": 2702,
+      "one_word_basis": 3085,
+      "raw_reason": 3,
+      "reason_asof": 3
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/stock_observations.json",
+    "records": 5126,
+    "bytes": 7365804,
+    "sha256": "f32591c25173f0fe0f3406dbc394f0b7c821ae5d976b35f0f233f0ece59731c7",
+    "fields": [
+      "all_day_one_word",
+      "broken_at_close",
+      "business_verified",
+      "closed_limit_up",
+      "code",
+      "date",
+      "execution_verified",
+      "fetched_at",
+      "first_seal",
+      "height",
+      "historical_point_in_time_verified",
+      "mapping_confidence",
+      "name",
+      "one_word_basis",
+      "published_one_word_label",
+      "raw_reason",
+      "reason_asof",
+      "source_sha256",
+      "source_url",
+      "theme_association_evidence",
+      "theme_ids"
+    ],
+    "missing_fields": {
+      "all_day_one_word": 3085,
+      "fetched_at": 2668,
+      "first_seal": 1754,
+      "height": 2702,
+      "one_word_basis": 3085,
+      "raw_reason": 3,
+      "reason_asof": 3
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_daily.csv",
+    "records": 14480,
+    "bytes": 2478557,
+    "sha256": "06f43acc68d0835a28b36a7bb28b2c37b2e19fd37378feeea24231f5cc8f5f5b",
+    "fields": [
+      "active_signal",
+      "advancing_ratio",
+      "broken_count",
+      "catalyst_evidence",
+      "catalyst_verified",
+      "count_kind",
+      "date",
+      "mapping_scope",
+      "market_limit_up_count",
+      "max_height",
+      "observation_scope",
+      "observed_broken_count",
+      "observed_limit_up_count",
+      "relative_return_pct",
+      "theme_id",
+      "theme_name",
+      "turnover_share"
+    ],
+    "missing_fields": {
+      "active_signal": 362,
+      "advancing_ratio": 14480,
+      "broken_count": 14480,
+      "market_limit_up_count": 362,
+      "max_height": 362,
+      "observed_broken_count": 362,
+      "observed_limit_up_count": 362,
+      "relative_return_pct": 14480,
+      "turnover_share": 14480
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "clean/theme_daily.json",
+    "records": 14480,
+    "bytes": 8740894,
+    "sha256": "eb56d6238be5f91a792bc0803eeb5e88f2138d8949ba53fff0bba612bc6da3d1",
+    "fields": [
+      "active_signal",
+      "advancing_ratio",
+      "broken_count",
+      "catalyst_evidence",
+      "catalyst_verified",
+      "count_kind",
+      "date",
+      "mapping_scope",
+      "market_limit_up_count",
+      "max_height",
+      "observation_scope",
+      "observed_broken_count",
+      "observed_limit_up_count",
+      "relative_return_pct",
+      "theme_id",
+      "theme_name",
+      "turnover_share"
+    ],
+    "missing_fields": {
+      "active_signal": 362,
+      "advancing_ratio": 14480,
+      "broken_count": 14480,
+      "market_limit_up_count": 362,
+      "max_height": 362,
+      "observed_broken_count": 362,
+      "observed_limit_up_count": 362,
+      "relative_return_pct": 14480,
+      "turnover_share": 14480
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "implementation.json",
+    "records": 1,
+    "bytes": 3087,
+    "sha256": "c9eed155ad423ab7cfc0e8264e3be7838e745688a607284315dfadc6876366d6",
+    "fields": [
+      "config_sha256",
+      "dependencies",
+      "modules",
+      "python"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "raw/2026-10-12.html",
+    "records": null,
+    "bytes": 388792,
+    "sha256": "0de65840fe603f5149791b5ffa6501dc0b7eb186e7b7007687b57361d6f2c938",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-12.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "72898d1213e65a3f85b1b2def80799ddb1b898989e3a6455c10a80fb0bfeea40",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-13.html",
+    "records": null,
+    "bytes": 483865,
+    "sha256": "fb681f8f1bf7333fa74590a767f2f54719c8e7ee822a7787781909122c77fe4e",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-13.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "5efcfcdc2863f9da3f2eb3cc61387d840ec17a52bd1e37ab45e551f6aca720de",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-14.html",
+    "records": null,
+    "bytes": 361639,
+    "sha256": "7e1514c3333b06c5763fb251a13a4642e87a8c8020b40eb7ce2540aa17f9d15b",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-14.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "124bca64e3e51c56680a1f97bf73749ac747b5966e158df4a8537cceee3030e0",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-15.html",
+    "records": null,
+    "bytes": 289775,
+    "sha256": "82521ba19868c068ca7242d9242a80a3ccd09388e9e986d1a0d04ffbd855477b",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-15.meta.json",
+    "records": 1,
+    "bytes": 442,
+    "sha256": "5f5c8ae6b0d687897947ab9534ad61796d6bfe2be9dd0b2a2a00f01865e4f02d",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-16.html",
+    "records": null,
+    "bytes": 612329,
+    "sha256": "f07dd94c81f8aae724ee4e67d3abfce132936dc1417f66f6e0df568f0ca056b1",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-16.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "042b76eca7b0f25b27659764655afed51253396ed8fbb58eb00da98decead9b0",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-19.html",
+    "records": null,
+    "bytes": 525849,
+    "sha256": "7789da39712fcd36827b780a9a57a09e0c6535af639c13bcff417b66c3cfd159",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-19.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "9d9996777468358e7e9228afaa7a7248eee70938eab092e09cad82764e24fb61",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-20.html",
+    "records": null,
+    "bytes": 899993,
+    "sha256": "80a058864f064059f5e3a9194fac876a3e5b5b849c1bddcd737d282ff4e5d8eb",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-20.meta.json",
+    "records": 1,
+    "bytes": 442,
+    "sha256": "73484e9e9fb299815db2bcdfd2e157320cee42917d50d9622e97feb67ac6d498",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-21.html",
+    "records": null,
+    "bytes": 448697,
+    "sha256": "c833e68f60779e8a9df99f0c296d91eeb97a225e2b07c91ffab66c6629948683",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-21.meta.json",
+    "records": 1,
+    "bytes": 442,
+    "sha256": "571aadc1fb8d298e1c001604f7a8b1fcdc16803c4c11d10a7959d40406ac371f",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-22.html",
+    "records": null,
+    "bytes": 355919,
+    "sha256": "0375066f86aa81f7330314bee969b757fb1d8c642b0caae634289c27ec9c7d04",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-22.meta.json",
+    "records": 1,
+    "bytes": 442,
+    "sha256": "9769c6723958540565157ae7d5872b8246fc83655786623f2b770ea1d1d194c1",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-23.html",
+    "records": null,
+    "bytes": 1004184,
+    "sha256": "ee779d24af09109a6486addeadb75fa9ea797d43354742dd919577e958862f04",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-23.meta.json",
+    "records": 1,
+    "bytes": 442,
+    "sha256": "e6b8142f386db43de2258075b361bac0af70c8d16f94b12734a8dc022c3fc126",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-26.html",
+    "records": null,
+    "bytes": 478547,
+    "sha256": "bf2cfd3b66ece7782f671c04743f20096de581b3bb898d20a10561cbed07f2b9",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-26.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "dbb03647cc6f569c03d7afa8825176136462a0039373c697681baba4c080c5e0",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-27.html",
+    "records": null,
+    "bytes": 417002,
+    "sha256": "fc06113dd4a2b2356ea7b3373ce4071ba72b379cbafcc7fa1ec646fb5a13dfcb",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-27.meta.json",
+    "records": 1,
+    "bytes": 442,
+    "sha256": "59324b805596baad21aa7a7483bb520c6cdaefd6699fcf74e68b6f14541bcdfe",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-28.html",
+    "records": null,
+    "bytes": 1076464,
+    "sha256": "7e51b0ca3035e078a8b07c4c58aef1cdaef0172e0b0736559d398e38e35eca84",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-28.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "5ffffdd781b7b5f61ea8b9e6a0ee2c7a985966f1f7527968f14bc085fd6815c2",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-29.html",
+    "records": null,
+    "bytes": 394406,
+    "sha256": "bf12787fcb3e1acfc292c109e8fb977e915490fffc53f4a6f851a72dc5655a34",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-29.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "a6a3ae74cecf9fcb87075dc8425350516891d37e82c11a2aed77cfa6f2e1396b",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-30.html",
+    "records": null,
+    "bytes": 357797,
+    "sha256": "0fa74df0f05e755b5ed320490ecdb7a43c00076adf5ad44dd66be594a2365c24",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-10-30.meta.json",
+    "records": 1,
+    "bytes": 442,
+    "sha256": "bc1befc15234e3f5d368be505d549dbec0ea324a1f73a52386f9ee1df66647c9",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-02.html",
+    "records": null,
+    "bytes": 1192546,
+    "sha256": "7245da72679b79addcc7fbf807452a6b1dd2d66ed3a611043f80200f0c2f590e",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-02.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "eb4df2d56778b56352fae38028941851e13c2e48100672c588385d7f65a01292",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-03.html",
+    "records": null,
+    "bytes": 472568,
+    "sha256": "8f0298e0cc5c8e574b43ebd98f69c258d221b0e54bd783ce884669e9e231e73f",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-03.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "a687ff017e89b7af388d4dc8821c8dd6e2e6663ddd36b2955abab634757ef5ca",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-04.html",
+    "records": null,
+    "bytes": 1473859,
+    "sha256": "7eed0df9c61fb0829ee7f203689e10aaaabbd52ef5b14b219931c53839e6040f",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-04.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "bc1dd97265a89f7e872cf93ce952b0e77f7573ff898ccdcc4d837d753f2a7e6e",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-05.html",
+    "records": null,
+    "bytes": 891320,
+    "sha256": "93ff8c7f8b21fd8d5d877e33aca4a0e9719f56be5a90c17c1c29b645ab9a66db",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-05.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "7d7f58e35696129dca93cc879f7ffeb0f6553671201c8014cbd93631383acf42",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-06.html",
+    "records": null,
+    "bytes": 319246,
+    "sha256": "89499a67f5059c136f16d845a71e2b38bf64ac9d58d5350c8f43c7e2f14db1aa",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-06.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "88aab21e6592ca8b53b29aad3c7d2bc107017c292b0e88076bf5914aa7736658",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-09.html",
+    "records": null,
+    "bytes": 556643,
+    "sha256": "ad3714b9da1ece27cbf8141c857f8b81a79d706885d2b0f752fb929687bc210e",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-09.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "e3c3f2d36e1f6e9e32403430d1bbf07dfc7586edee733c1c21d97dbf305d0812",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-10.html",
+    "records": null,
+    "bytes": 974841,
+    "sha256": "fe4895e8f525c00f09e8d5ac76924daf19a950186a5f4850850f868837c9778e",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-10.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "fb945f4606cd210a9712d7f1eb934aaf40c9d063a58467caf0fbfd6fded36c7d",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-11.html",
+    "records": null,
+    "bytes": 842668,
+    "sha256": "6f53b2ed777ccfed4753563369fb11bdf18042f09edb026fbed61559aae0dc07",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-11.meta.json",
+    "records": 1,
+    "bytes": 443,
+    "sha256": "9a9456e9eae0cfbddf4f8d490b39d2bd10814cfbb0cfad4b9eff303354d5e6fe",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {
+      "fetched_at": 1
+    },
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-12.html",
+    "records": null,
+    "bytes": 269251,
+    "sha256": "4aef8482d12d0468c428885187732fcf6dbe788b209f8b00570e8b15ee0bfa39",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-12.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "ef2e7e7c152e7ca744624b0e7b76dbb85a6974c9e8a883c837ea69efc0f42cf7",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-13.html",
+    "records": null,
+    "bytes": 215466,
+    "sha256": "f95c496a090969c307ae43f1954f3528af1e824512a463fbd4a49e4b1c932571",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-13.meta.json",
+    "records": 1,
+    "bytes": 473,
+    "sha256": "51c799e8444f017a0defd6ce6d6c16fdad6ff49b747c31546c90c5d442850f88",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-16.html",
+    "records": null,
+    "bytes": 212518,
+    "sha256": "8ee9c3142f40f4c78aad3a5b94f4d8ead2437217c409f4645a0c9ac364d3be41",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-16.meta.json",
+    "records": 1,
+    "bytes": 473,
+    "sha256": "1670e1e897cc6fff018ee949011c9589a9b6d2a3d09bba5d1d1023383bf063c9",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-17.html",
+    "records": null,
+    "bytes": 241373,
+    "sha256": "4d42fcbdd0eefb8e28c6a2c0b358569d53389ed5acb92aef8fa18a35f2e7db57",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-17.meta.json",
+    "records": 1,
+    "bytes": 473,
+    "sha256": "422d8cec897db69233ce98e189146bea5554d8ade8e261bd0c990683ed82733c",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-18.html",
+    "records": null,
+    "bytes": 265746,
+    "sha256": "da13c562be8c4571e109bf206d8e6a6726c24e9457bbc221dbd517b715b92656",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-18.meta.json",
+    "records": 1,
+    "bytes": 473,
+    "sha256": "978c87a318555a043b0aa775323b28ff7bd90f16d14279f4f11c94df465330c1",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-19.html",
+    "records": null,
+    "bytes": 209054,
+    "sha256": "8d21010ebf3aa2f31ab2f137e9c091bb0885249c453cfd36c0d7a854fa639c3e",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-19.meta.json",
+    "records": 1,
+    "bytes": 473,
+    "sha256": "4cbae883165d5b29416ced9f14fd5303e66ab188b644fa69d9d683393d3b8de6",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-20.html",
+    "records": null,
+    "bytes": 160467,
+    "sha256": "2f0f1aeece1f6d30a371bbd228d27d9dd7737c91971c638a352205a88197de98",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-20.meta.json",
+    "records": 1,
+    "bytes": 473,
+    "sha256": "c49f761e42a2e51d336e2faea705fa497da6b04b8026b1d749e77f9a8395fffc",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-23.html",
+    "records": null,
+    "bytes": 653175,
+    "sha256": "516caca1f669b7da4b76d009a052ef0add0b3bb37b871a5e144d22858d37ee8c",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-23.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "98f2f322d66aca2646d0823b28848c1ac7d48acdb8065a367afe1746cc87e816",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-24.html",
+    "records": null,
+    "bytes": 564027,
+    "sha256": "7eb23f4548e9f7387f43d6e28b47ef5e9b67d6fea3ddd9bff1c4e26260fd8625",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-24.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "371d35fa26204d207b25a79e9a30214c85a6d08d6bc18f3d3172366b8064f655",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-25.html",
+    "records": null,
+    "bytes": 276685,
+    "sha256": "b9af60eec4184530acb2e9c2826b7d5eb8cf3a3428b1205e84381e0a15224be7",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-25.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "7af18393d8d2103403db4f5d8d6209f933a830bb4b37804ed524419a1915343e",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-26.html",
+    "records": null,
+    "bytes": 305968,
+    "sha256": "b651e25b586f8ae03dd05d66f0a356562b9c4f648d57a68a47f159e316e231f5",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-26.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "ef071e40128f9890df6aae04df3ca3867afdea1279dfdfae0e89a1cb30618813",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-27.html",
+    "records": null,
+    "bytes": 1593818,
+    "sha256": "336a525f31f4b68bed2dc8de1221d30c788fd5f918c191c6dc441d5c9081b8d1",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-27.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "43b9769cb74b23c1f057e1b5cc14a1ebd0f7604f367da5e844be0a96baf56717",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-30.html",
+    "records": null,
+    "bytes": 1202981,
+    "sha256": "84359f6376e93d7347e2a3f3cc110bc15f8d1ebab303bcc82cbe11c117d77675",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-11-30.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "e5cceddd301ac57e5f8383d6bca0fbae2bcb88e52bedd5362e2d20770106e99d",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-12-01.html",
+    "records": null,
+    "bytes": 495345,
+    "sha256": "b48eb9d1cd8929e9af8c56cfa25da617cadf5230fe21ecb3b8b649d1420e7c43",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-12-01.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "dcd96a695a1a7abc7c53961ecb742d5020606d355928de9d866c2ed0fe07a9f9",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-12-02.html",
+    "records": null,
+    "bytes": 525629,
+    "sha256": "001c240ae5630b0fb5abf5ac024a49a0b6190942f616af88428aefb3c26f6195",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-12-02.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "18cbd4abd7ed77b2ac8753a41b92a67906852a4bf962ed565ea8fa5c85b5739f",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-12-03.html",
+    "records": null,
+    "bytes": 420979,
+    "sha256": "9ae7742ea90dedb6c52f462a3afef21d252af8ecc16a6029d69a033397d8cb80",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/2026-12-03.meta.json",
+    "records": 1,
+    "bytes": 474,
+    "sha256": "ffe56359e9f0c98663def3596548e6f17e8ff5a4768c77f67073eb28dd6c4df0",
+    "fields": [
+      "date",
+      "fetched_at",
+      "historical_point_in_time_verified",
+      "mapping_scope",
+      "original_fetched_at_unknown",
+      "reused",
+      "rows",
+      "sha256",
+      "snapshot_saved_at",
+      "source_url",
+      "status"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "report.json",
+    "records": 1,
+    "bytes": 6289539,
+    "sha256": "9f6b48479f0d32921ebe452a4a69aaf717edb368b3439b04cb44d4ebaebbd4b1",
+    "fields": [
+      "automation",
+      "changes",
+      "core_by_theme",
+      "coverage",
+      "cross_checks",
+      "missing_data",
+      "ranking_scope",
+      "rankings",
+      "return_kind",
+      "schema_version",
+      "selection",
+      "state_history",
+      "status",
+      "trade_date",
+      "trading"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "report.md",
+    "records": null,
+    "bytes": 3135,
+    "sha256": "fa85259399eec4b602978ef061815d42e37ab3007810fb3df473de08c6c5210d",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "sources.json",
+    "records": 1,
+    "bytes": 2,
+    "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "summary.json",
+    "records": 1,
+    "bytes": 1770,
+    "sha256": "8328e203e77aa245403b840fb3eca791429efd21f12f61304957962d1349c5d3",
+    "fields": [
+      "coverage",
+      "missing_data",
+      "run_id",
+      "status",
+      "trade_date"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "upstream_refs.json",
+    "records": 30,
+    "bytes": 15080,
+    "sha256": "fd8387864f1d3974e60fefb5347f52e5945247fb2216a5bcfa862742d73b62a7",
+    "fields": [
+      "date",
+      "files",
+      "run_id"
+    ],
+    "missing_fields": {},
+    "source_refs": [],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  }
+]
