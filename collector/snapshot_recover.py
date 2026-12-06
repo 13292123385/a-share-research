@@ -12,7 +12,7 @@ from .snapshot_public import load_snapshot
 
 def recover(output, trade_date, session):
     date.fromisoformat(trade_date)
-    if session not in ('midday', 'close'):
+    if session not in ('midday', 'tail', 'close'):
         raise ValueError('invalid session')
     daily = Path(output) / trade_date / session
     pointer = json.loads((daily / 'latest.json').read_text(encoding='utf-8'))
@@ -34,7 +34,7 @@ def recover(output, trade_date, session):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--session', choices=('auto', 'midday', 'close'), default='auto')
+    parser.add_argument('--session', choices=('auto', 'midday', 'tail', 'close'), default='auto')
     parser.add_argument('--date', type=date.fromisoformat)
     parser.add_argument('--output', default='snapshot-data')
     args = parser.parse_args()

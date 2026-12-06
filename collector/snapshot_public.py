@@ -15,7 +15,8 @@ FIELDS = ('代码', '名称', '最新价', '今开', '最高', '最低', '昨收
           '成交量', '成交额', '换手率', '市盈率', '市盈率-动态', '市净率', '总市值', '流通市值',
           'quote_timestamp', 'quote_status')
 META = ('schema_version', 'universe', 'universe_label', 'trade_date', 'session', 'run_id', 'fetched_at', 'finished_at',
-        'status', 'records', 'expected_count', 'coverage', 'quality', 'units', 'source_run_id', 'scope_adjusted_at')
+        'status', 'records', 'expected_count', 'coverage', 'quality', 'units', 'source_run_id', 'scope_adjusted_at',
+        'timing', 'coverage_ratio')
 COVERAGE_FIELDS = ('status', 'expected_count', 'observed_count', 'missing_codes', 'unexpected_codes',
                    'duplicate_codes', 'unavailable_rosters', 'all_market_verified')
 QUALITY_FIELDS = ('invalid_codes', 'stale_codes', 'suspended_codes', 'missing_fields',
@@ -39,7 +40,7 @@ def csv_text(rows):
 
 
 def make_files(snapshot, repository):
-    if snapshot.get('session') not in ('midday', 'close') or snapshot.get('status') not in ('complete', 'partial'):
+    if snapshot.get('session') not in ('midday', 'tail', 'close') or snapshot.get('status') not in ('complete', 'partial'):
         raise ValueError('not a publishable market snapshot')
     # Rows never inherit arbitrary provider/private archive fields.
     rows = [{key: row.get(key) for key in FIELDS} for row in snapshot['rows']]
@@ -71,7 +72,7 @@ def make_files(snapshot, repository):
         '下载snapshot.json或quotes.csv读取全部股票；网页工具若截断，按chunks逐片读取并核对条数与SHA256。'
         '缺失/null不可当作零；partial不可称为完整快照。午盘与收盘独立保存。')
     files[prefix + 'latest.json'] = encode(manifest)
-    lines = ['# ' + (payload.get('universe_label') or '全市场') + ('午盘' if session == 'midday' else '收盘') + '快照', '',
+    lines = ['# ' + (payload.get('universe_label') or '全市场') + {'midday':'午盘', 'tail':'尾盘', 'close':'收盘'}[session] + '快照', '',
              f"交易日：{payload['trade_date']}；状态：{payload['status']}；股票数：{len(rows)}/{payload['expected_count']}。",
              f"采集：{payload['fetched_at']}；完成：{payload['finished_at']}。", '',
              '[完整性清单](' + base + prefix + 'latest.json) · [全部股票CSV](' + base + prefix + 'quotes.csv) · [全部股票JSON](' + base + prefix + 'snapshot.json)',
@@ -140,11 +141,12 @@ def publish(snapshot, repository, token):
         exported['market/index.json'] = encode({'schema_version': 1,
             'midday': 'https://raw.githubusercontent.com/' + repository + '/main/market/midday/latest.json',
             'close': 'https://raw.githubusercontent.com/' + repository + '/main/market/close/latest.json',
+            'tail': 'https://raw.githubusercontent.com/' + repository + '/main/market/tail/latest.json',
             'note': '午盘11:30后、收盘15:00后独立采集。先核对日期和完整性；超过午休时间不能补造午盘。'})
         public_base = 'https://raw.githubusercontent.com/' + repository + '/main/'
         exported['market/index.md'] = '# 沪深主板快照读取入口\n\n' + '\n'.join(
             '- [' + label + '](' + public_base + 'market/' + name + '/index.md)；[完整性清单](' + public_base + 'market/' + name + '/latest.json)'
-            for name, label in [('midday', '午盘全部股票'), ('close', '收盘全部股票')]) + '\n\n每个时段都提供完整JSON、CSV与每片100只的分片。核对日期、status、coverage、quality后再分析。\n'
+            for name, label in [('midday', '午盘全部股票'), ('tail', '尾盘主板股票'), ('close', '收盘全部股票')]) + '\n\n每个时段都提供完整JSON、CSV与每片100只的分片。核对日期、status、coverage、quality后再分析。\n'
         entries = []
         for path, content in exported.items():
             entry = dict(path=path, mode='100644', type='blob')

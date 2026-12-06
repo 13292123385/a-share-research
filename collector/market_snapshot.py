@@ -61,10 +61,12 @@ def session_for(now, requested='auto'):
     """Return a valid session or None; an afternoon quote cannot fill midday."""
     now = now.astimezone(TZ)
     t = now.time().replace(tzinfo=None)
-    if requested not in ('auto', 'midday', 'close'):
+    if requested not in ('auto', 'midday', 'tail', 'close'):
         raise ValueError('invalid_session')
     if requested in ('auto', 'midday') and time(11, 30) <= t < time(13):
         return 'midday'
+    if requested == 'tail' and time(14, 45) <= t < time(14, 50):
+        return 'tail'
     if requested in ('auto', 'close') and time(15) <= t:
         return 'close'
     return None
@@ -101,6 +103,8 @@ def parse_quote(symbol, fields, trade_date, session, fetched_at=None):
     in_session = bool(stamp and stamp.date().isoformat() == trade_date and
                       (time(11, 29) <= stamp.time().replace(tzinfo=None) < time(13)
                        if session == 'midday' else
+                       time(14, 45) <= stamp.time().replace(tzinfo=None) < time(14, 50)
+                       if session == 'tail' else
                        stamp.time().replace(tzinfo=None) >= time(14, 59)))
     if stamp and fetched_at and stamp > fetched_at.astimezone(TZ):
         invalid.append('quote_timestamp_in_future')
@@ -312,6 +316,19 @@ def capture(output='snapshot-data', session='auto', now=None, collector_factory=
         snapshot.update(records=0, expected_count=None, coverage=None, quality=None,
                         reason='trade_calendar_unavailable' if status == 'calendar_unknown' else 'non_trading_day')
     snapshot['finished_at'] = (now_fn() if now_fn else datetime.now(TZ)).isoformat()
+    if selected == 'tail':
+        finished = datetime.fromisoformat(snapshot['finished_at'])
+        deadline = now.replace(hour=14, minute=50, second=0, microsecond=0)
+        stamps = sorted(row['quote_timestamp'] for row in snapshot['rows'] if row.get('quote_timestamp'))
+        snapshot['timing'] = dict(target_deadline=deadline.isoformat(),
+            collection_seconds=(finished - now).total_seconds(),
+            collection_deadline_met=finished < deadline,
+            quote_time_min=stamps[0] if stamps else None,
+            quote_time_max=stamps[-1] if stamps else None,
+            publication_deadline_met=None,
+            note='采集完成不等于发布或GPT查询完成；发布耗时须以运行日志实测。')
+        snapshot['coverage_ratio'] = (snapshot['records'] / snapshot['expected_count']
+                                      if snapshot.get('expected_count') else None)
     root, promoted = archive_snapshot(output, snapshot)
     print(f'Snapshot {trade_date} {selected}: {snapshot["status"]} '
           f'{snapshot["records"]}/{snapshot["expected_count"]}; promoted={promoted}', flush=True)
@@ -323,7 +340,7 @@ def capture(output='snapshot-data', session='auto', now=None, collector_factory=
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--session', choices=('auto', 'midday', 'close'), default='auto')
+    parser.add_argument('--session', choices=('auto', 'midday', 'tail', 'close'), default='auto')
     parser.add_argument('--output', default='snapshot-data')
     args = parser.parse_args()
     snapshot = capture(args.output, args.session)

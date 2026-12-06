@@ -11,7 +11,9 @@ def seconds_until_capture(now, session='auto'):
     now = now.astimezone(TZ)
     if now.weekday() >= 5:
         return 0
-    for name, hour, minute, start_hour in (('midday', 11, 30, 11), ('close', 15, 0, 14)):
+    for name, hour, minute, start_hour in (('midday', 11, 30, 11), ('tail', 14, 45, 14), ('close', 15, 0, 14)):
+        if name == 'tail' and session != 'tail':
+            continue
         if session not in ('auto', name):
             continue
         target = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
@@ -22,7 +24,7 @@ def seconds_until_capture(now, session='auto'):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--session', choices=('auto', 'midday', 'close'), default='auto')
+    parser.add_argument('--session', choices=('auto', 'midday', 'tail', 'close'), default='auto')
     args = parser.parse_args()
     while True:
         now = datetime.now(TZ)

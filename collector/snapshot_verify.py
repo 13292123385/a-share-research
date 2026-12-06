@@ -73,7 +73,7 @@ def verify(repository, session, expected_day=None, expected_run=None):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--session', required=True, choices=('midday', 'close'))
+    parser.add_argument('--session', required=True, choices=('midday', 'tail', 'close'))
     parser.add_argument('--date')
     parser.add_argument('--run-id')
     parser.add_argument('--repository', default='13292123385/a-share-market-data')

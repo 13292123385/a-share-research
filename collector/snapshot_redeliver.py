@@ -13,7 +13,7 @@ def main():
     day = datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat()
     repository = os.environ.get('PUBLIC_FEED_REPOSITORY', '13292123385/a-share-market-data')
     failures = 0
-    for session in ('midday', 'close'):
+    for session in ('midday', 'tail', 'close'):
         if not (Path('snapshot-data') / day / session / 'latest.json').exists():
             print('No saved session to redeliver:', day, session, flush=True)
             continue
