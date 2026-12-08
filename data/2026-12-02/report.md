@@ -1,11 +1,11 @@
 # 2026-12-02 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-02T21:25:37.200643+08:00
+状态：partial；抓取时间：2026-12-09T03:24:45.114208+08:00
 
 采集范围：closing_snapshot；采集状态：partial；研究状态：limited
 
 ## 已验证数据（仅指公开接口指定日期返回值，不代表审计或可成交）
-{"mainboard_limit_up_count": 73, "mainboard_height": 6.0, "first_board_candidates": 61, "all_day_one_word_excluded": 5, "one_word_unknown": 0, "broken_count": 26, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-12-02T00:00:00.000", "open": 3655.25, "close": 3667.76, "high": 3682.58, "low": 3649.23, "amount": 478782352.0}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-12-02T00:00:00.000", "open": 11046.89, "close": 11062.43, "high": 11140.06, "low": 10946.99, "amount": 621285886.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-12-02T00:00:00.000", "open": 2485.8, "close": 2484.3, "high": 2513.28, "low": 2448.14, "amount": 195862199.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-12-02T00:00:00.000", "close": 2652.07, "source": "中证指数官网", "index_code": "932000"}]}
+{"mainboard_limit_up_count": 73, "mainboard_height": 6.0, "first_board_candidates": 61, "all_day_one_word_excluded": 5, "one_word_unknown": 0, "broken_count": 26, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-12-02", "open": 3655.25, "close": 3667.76, "high": 3682.58, "low": 3649.23, "volume": 478782352, "amount": 835437352073.2}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-12-02", "open": 11046.89, "close": 11062.43, "high": 11140.06, "low": 10946.99, "volume": 621285886, "amount": 982838230519.67}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-12-02", "open": 2485.8, "close": 2484.3, "high": 2513.28, "low": 2448.14, "volume": 205931851, "amount": 491092992043.25}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-12-02T00:00:00.000", "close": 2652.07, "source": "中证指数官网", "index_code": "932000"}]}
 
 ## 估算值
 {"market": {"up": 3803, "down": 1598, "flat": 181, "turnover_yuan": 1834865327686.0, "records": 5582, "unknown_direction": 0, "unknown_amount": 0, "source": "新浪", "scope": "沪深北候选范围（以官方名单核验结果为准）", "note": "收盘后实时快照汇总；分页完整性和行情日期未获独立验证，可能含停牌平盘"}}
@@ -37,49 +37,10 @@
 - limit_down: empty_unverified，行数=0
 - official_szse_summary: error，行数=None
 - official_szse_summary_retry: ok，行数=14
-- price_600505: ok，行数=1
-- price_600525: ok，行数=1
-- price_600545: ok，行数=1
-- price_600560: ok，行数=1
-- price_600699: ok，行数=1
-- price_600715: ok，行数=1
-- price_600738: ok，行数=1
-- price_600743: ok，行数=1
-- price_600980: ok，行数=1
-- price_601595: ok，行数=1
-- price_601908: ok，行数=1
-- price_603007: ok，行数=1
-- price_603067: ok，行数=1
-- price_603072: ok，行数=1
-- price_603105: ok，行数=1
-- price_603179: ok，行数=1
-- price_603226: ok，行数=1
-- price_603232: ok，行数=1
-- price_603286: ok，行数=1
-- price_603435: ok，行数=1
-- price_603500: ok，行数=1
-- price_603516: ok，行数=1
-- price_603686: ok，行数=1
-- price_603711: ok，行数=1
-- price_603728: ok，行数=1
-- price_603809: ok，行数=1
-- price_603880: ok，行数=1
-- price_605003: ok，行数=1
-- price_605018: ok，行数=1
-- price_605033: ok，行数=1
-- price_605133: ok，行数=1
-- price_605287: ok，行数=1
-- price_605288: ok，行数=1
-- price_605378: ok，行数=1
-- index_sh000001: error，行数=None
-- index_retry_sh000001: error，行数=None
-- index_fallback_sh000001: ok，行数=1
-- index_sz399001: error，行数=None
-- index_retry_sz399001: error，行数=None
-- index_fallback_sz399001: ok，行数=1
+- index_sh000001: ok，行数=1
+- index_sz399001: ok，行数=1
 - index_sz399006: error，行数=None
-- index_retry_sz399006: error，行数=None
-- index_fallback_sz399006: ok，行数=1
+- index_retry_sz399006: ok，行数=1
 - index_csi932000: error，行数=None
 - index_retry_csi932000: error，行数=None
 - index_official_csi932000: ok，行数=1
