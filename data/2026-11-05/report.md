@@ -1,11 +1,11 @@
 # 2026-11-05 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-04T02:52:01.220247+08:00
+状态：partial；抓取时间：2026-12-09T20:52:08.496174+08:00
 
 采集范围：historical_pools_candidate_prices_indices；采集状态：partial；研究状态：limited
 
 ## 已验证数据（仅指公开接口指定日期返回值，不代表审计或可成交）
-{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-05T00:00:00.000", "open": 3646.57, "close": 3689.91, "high": 3701.59, "low": 3646.57, "amount": 571291638.0}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-05T00:00:00.000", "open": 11216.81, "close": 11471.09, "high": 11613.4, "low": 11215.48, "amount": 672558794.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-05T00:00:00.000", "open": 2493.73, "close": 2566.8, "high": 2625.98, "low": 2493.67, "amount": 225321557.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-05T00:00:00.000", "close": 2785.55, "source": "中证指数官网", "index_code": "932000"}]}
+{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-05", "open": 3646.57, "close": 3689.91, "high": 3701.59, "low": 3646.57, "volume": 571291638, "amount": 979711778222.0}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-05T00:00:00.000", "open": 11216.81, "close": 11471.09, "high": 11613.4, "low": 11215.48, "amount": 672558794.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-05T00:00:00.000", "open": 2493.73, "close": 2566.8, "high": 2625.98, "low": 2493.67, "amount": 225321557.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-05T00:00:00.000", "close": 2785.55, "source": "中证指数官网", "index_code": "932000"}]}
 
 ## 估算值
 {}
@@ -19,8 +19,8 @@
 - 全市场收盘快照；不跨日套用实时数据
 - limit_up:empty_unverified
 - yesterday_pool:empty_unverified
-- broken:empty_unverified
-- limit_down:empty_unverified
+- broken:error
+- limit_down:error
 
 ## 候选股价格覆盖
 {"historical_available": 0, "historical_fetched": 0, "reused": 0, "missing_codes": [], "budget_seconds": 420, "note": "首板优先；历史价格为不复权日线，不能证明实际成交；实时快照仍为未独立核验估算"}
@@ -37,11 +37,9 @@
 - calendar: ok，行数=8797
 - limit_up: empty_unverified，行数=0
 - yesterday_pool: empty_unverified，行数=0
-- broken: empty_unverified，行数=0
-- limit_down: empty_unverified，行数=0
-- index_sh000001: error，行数=None
-- index_retry_sh000001: error，行数=None
-- index_fallback_sh000001: ok，行数=1
+- broken: error，行数=None
+- limit_down: error，行数=None
+- index_sh000001: ok，行数=1
 - index_sz399001: error，行数=None
 - index_retry_sz399001: error，行数=None
 - index_fallback_sz399001: ok，行数=1
