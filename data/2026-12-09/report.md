@@ -1,6 +1,6 @@
 # 2026-12-09 A股收盘复盘
 
-状态：complete_with_limitations；抓取时间：2026-12-09T17:58:08.499100+08:00
+状态：complete_with_limitations；抓取时间：2026-12-09T21:19:23.783681+08:00
 
 采集范围：closing_snapshot；采集状态：complete；研究状态：limited
 
@@ -22,10 +22,10 @@
 {"historical_available": 0, "historical_fetched": 0, "reused": 0, "missing_codes": [], "budget_seconds": 420, "note": "首板优先；历史价格为不复权日线，不能证明实际成交；实时快照仍为未独立核验估算"}
 
 ## 前两交易日首板后续跟踪
-{"rows": 122, "prices_available": 52, "missing_archive_dates": [], "missing_price_codes": ["002843", "002849", "002868", "002897", "002899", "002900", "002955", "002990", "002997", "003005", "003010", "600059", "600162", "600173", "600235", "600255", "600280", "600343", "600356", "600360", "600391", "600418", "600460", "600467", "600505", "600510", "600592", "600664", "600708", "600712", "600835", "600838", "600879", "600983", "600990", "601579", "601778", "603001", "603009", "603011", "603036", "603040", "603051", "603068", "603080", "603098", "603112", "603118", "603169", "603178", "603270", "603273", "603316", "603360", "603396", "603466", "603610", "603663", "603708", "603737", "603803", "603893", "603897", "603978", "603983", "603990", "605122", "605179", "605338", "605388"], "budget_seconds": 300, "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"}
+{"rows": 122, "prices_available": 120, "missing_archive_dates": [], "missing_price_codes": ["605338", "605388"], "budget_seconds": 300, "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"}
 
 ## 市场交叉核验
-{"trade_date": "2026-12-09", "status": "code_coverage_matched", "expected_count": 5583, "observed_count": 5583, "missing_codes": [], "unexpected_codes": [], "duplicate_codes": [], "unavailable_rosters": [], "exchanges": {"sh_main": {"expected": 1700, "observed": 1700, "missing_codes": []}, "sh_star": {"expected": 619, "observed": 619, "missing_codes": []}, "sz": {"expected": 2906, "observed": 2906, "missing_codes": []}, "bj": {"expected": 358, "observed": 358, "missing_codes": []}}, "all_market_verified": false, "note": "官方当前上市名单核对代码覆盖，不独立证明每只行情日期/收盘时点；停牌仍应保留且不能把缺失当平盘", "szse_turnover_check": {"status": "within_tolerance", "date_basis": "官方接口请求日期；返回表无独立日期列", "tolerance": 0.005, "official_yuan": 737105781140.3201, "snapshot_yuan": 735878767763.0, "relative_difference": 0.0016646367573211129}, "initial_missing_codes": ["689009"], "daily_supplement_codes": ["689009"], "archived_roster_sources": {}}
+{"trade_date": "2026-12-09", "status": "code_coverage_matched", "expected_count": 5583, "observed_count": 5583, "missing_codes": [], "unexpected_codes": [], "duplicate_codes": [], "unavailable_rosters": [], "exchanges": {"sh_main": {"expected": 1700, "observed": 1700, "missing_codes": []}, "sh_star": {"expected": 619, "observed": 619, "missing_codes": []}, "sz": {"expected": 2906, "observed": 2906, "missing_codes": []}, "bj": {"expected": 358, "observed": 358, "missing_codes": []}}, "all_market_verified": false, "note": "官方当前上市名单核对代码覆盖，不独立证明每只行情日期/收盘时点；停牌仍应保留且不能把缺失当平盘", "szse_turnover_check": {"status": "within_tolerance", "date_basis": "官方接口请求日期；返回表无独立日期列", "tolerance": 0.005, "official_yuan": 737105781140.3201, "snapshot_yuan": 735878767763.0, "relative_difference": 0.0016646367573211129}, "initial_missing_codes": [], "daily_supplement_codes": [], "archived_roster_sources": {"sh_main": "20261209T175808499100+0800/raw/official_roster_sh_main.json", "sh_star": "20261209T175808499100+0800/raw/official_roster_sh_star.json", "sz": "20261209T175808499100+0800/raw/official_roster_sz_retry1.json", "bj": "20261209T175808499100+0800/raw/official_roster_bj.json"}}
 
 主观题材三问及新鲜度均待人工证据与评分；总分限制0–15。收益字段待验证买入与第三交易日行情后补充。
 
@@ -35,67 +35,76 @@
 - yesterday_pool: ok，行数=108
 - broken: ok，行数=21
 - limit_down: ok，行数=7
-- spot: error，行数=None
-- spot_fallback: ok，行数=5582
-- official_roster_sh_main: ok，行数=1700
-- official_roster_sh_star: ok，行数=619
-- official_roster_sz: error，行数=None
-- official_roster_sz_retry1: ok，行数=2906
-- official_roster_bj: ok，行数=358
-- official_szse_summary: ok，行数=14
-- market_quote_689009: ok，行数=1
-- price_000017: ok，行数=1
-- price_000062: ok，行数=1
-- price_000506: ok，行数=1
-- price_000525: ok，行数=1
-- price_000526: ok，行数=1
-- price_000547: ok，行数=1
-- price_000573: ok，行数=1
-- price_000668: ok，行数=1
-- price_000678: ok，行数=1
-- price_000711: ok，行数=1
-- price_000716: ok，行数=1
-- price_000721: ok，行数=1
-- price_000786: ok，行数=1
-- price_000788: ok，行数=1
-- price_000889: ok，行数=1
-- price_000890: ok，行数=1
-- price_001223: ok，行数=1
-- price_001280: ok，行数=1
-- price_001282: ok，行数=1
-- price_001306: ok，行数=1
-- price_001337: ok，行数=1
-- price_002045: ok，行数=1
-- price_002069: ok，行数=1
-- price_002076: ok，行数=1
-- price_002086: ok，行数=1
-- price_002123: ok，行数=1
-- price_002131: ok，行数=1
-- price_002149: ok，行数=1
-- price_002161: ok，行数=1
-- price_002164: ok，行数=1
-- price_002172: ok，行数=1
-- price_002173: ok，行数=1
-- price_002195: ok，行数=1
-- price_002208: ok，行数=1
-- price_002272: ok，行数=1
-- price_002297: ok，行数=1
-- price_002331: ok，行数=1
-- price_002338: ok，行数=1
-- price_002372: ok，行数=1
-- price_002456: ok，行数=1
-- price_002467: ok，行数=1
-- price_002531: ok，行数=1
-- price_002568: ok，行数=1
-- price_002578: ok，行数=1
-- price_002692: ok，行数=1
-- price_002696: ok，行数=1
-- price_002708: ok，行数=1
-- price_002713: ok，行数=1
-- price_002735: ok，行数=1
-- price_002786: ok，行数=1
-- price_002811: ok，行数=1
-- price_002819: ok，行数=1
+- official_szse_summary: error，行数=None
+- official_szse_summary_retry: ok，行数=14
+- price_002843: ok，行数=1
+- price_002849: ok，行数=1
+- price_002868: ok，行数=1
+- price_002897: ok，行数=1
+- price_002899: ok，行数=1
+- price_002900: ok，行数=1
+- price_002955: ok，行数=1
+- price_002990: ok，行数=1
+- price_002997: ok，行数=1
+- price_003005: ok，行数=1
+- price_003010: ok，行数=1
+- price_600059: ok，行数=1
+- price_600162: ok，行数=1
+- price_600173: ok，行数=1
+- price_600235: ok，行数=1
+- price_600255: ok，行数=1
+- price_600280: ok，行数=1
+- price_600343: ok，行数=1
+- price_600356: ok，行数=1
+- price_600360: ok，行数=1
+- price_600391: ok，行数=1
+- price_600418: ok，行数=1
+- price_600460: ok，行数=1
+- price_600467: ok，行数=1
+- price_600505: ok，行数=1
+- price_600510: ok，行数=1
+- price_600592: ok，行数=1
+- price_600664: ok，行数=1
+- price_600708: ok，行数=1
+- price_600712: ok，行数=1
+- price_600835: ok，行数=1
+- price_600838: ok，行数=1
+- price_600879: ok，行数=1
+- price_600983: ok，行数=1
+- price_600990: ok，行数=1
+- price_601579: ok，行数=1
+- price_601778: ok，行数=1
+- price_603001: ok，行数=1
+- price_603009: ok，行数=1
+- price_603011: ok，行数=1
+- price_603036: ok，行数=1
+- price_603040: ok，行数=1
+- price_603051: ok，行数=1
+- price_603068: ok，行数=1
+- price_603080: ok，行数=1
+- price_603098: ok，行数=1
+- price_603112: ok，行数=1
+- price_603118: ok，行数=1
+- price_603169: ok，行数=1
+- price_603178: ok，行数=1
+- price_603270: ok，行数=1
+- price_603273: ok，行数=1
+- price_603316: ok，行数=1
+- price_603360: ok，行数=1
+- price_603396: ok，行数=1
+- price_603466: ok，行数=1
+- price_603610: ok，行数=1
+- price_603663: ok，行数=1
+- price_603708: ok，行数=1
+- price_603737: ok，行数=1
+- price_603803: ok，行数=1
+- price_603893: ok，行数=1
+- price_603897: ok，行数=1
+- price_603978: ok，行数=1
+- price_603983: ok，行数=1
+- price_603990: ok，行数=1
+- price_605122: ok，行数=1
+- price_605179: ok，行数=1
 - index_sh000001: error，行数=None
 - index_retry_sh000001: error，行数=None
 - index_fallback_sh000001: ok，行数=1
