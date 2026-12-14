@@ -1,0 +1,1608 @@
+{
+  "calendar": {
+    "function": "tool_trade_date_hist_sina",
+    "provider": "AKShare / 新浪",
+    "parameters": {},
+    "fetched_at": "2026-12-14T23:44:43.330780+08:00",
+    "status": "ok",
+    "rows": 8797,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": null,
+    "sha256": "552e6d424c049845be3d46eeddf0f82347140c35ba8c14ad9948831dff55d9aa",
+    "finished_at": "2026-12-14T23:44:45.896173+08:00"
+  },
+  "limit_up": {
+    "function": "stock_zt_pool_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:44:45.900834+08:00",
+    "status": "ok",
+    "rows": 65,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "b2c508c00a5392d65e665cbe5dd0121e682c1ff443cac60f418e139fc1cc362a",
+    "finished_at": "2026-12-14T23:44:49.445897+08:00"
+  },
+  "yesterday_pool": {
+    "function": "stock_zt_pool_previous_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:44:49.446279+08:00",
+    "status": "ok",
+    "rows": 224,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "82dfc6a08d28de9797d709b3c485fe55393963582e03347562589d7b16146522",
+    "finished_at": "2026-12-14T23:44:53.311307+08:00"
+  },
+  "broken": {
+    "function": "stock_zt_pool_zbgc_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:44:53.311685+08:00",
+    "status": "ok",
+    "rows": 38,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "c094f27c6fbe0eab500572aad01dda67ebc4c1054caa6793ec3a97b5ed307871",
+    "finished_at": "2026-12-14T23:44:56.849429+08:00"
+  },
+  "limit_down": {
+    "function": "stock_zt_pool_dtgc_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:44:56.849665+08:00",
+    "status": "ok",
+    "rows": 16,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "922b6266a673907cb12ecd35ad0442f9c21a48c07387c3c57940e8ad85044135",
+    "finished_at": "2026-12-14T23:45:00.311285+08:00"
+  },
+  "official_szse_summary": {
+    "function": "stock_szse_summary",
+    "provider": "AKShare / 深圳证券交易所",
+    "parameters": {
+      "date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:45:00.348127+08:00",
+    "status": "error",
+    "rows": null,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "error": "requests.exceptions.ConnectionError",
+    "finished_at": "2026-12-14T23:45:04.557934+08:00"
+  },
+  "official_szse_summary_retry": {
+    "function": "stock_szse_summary",
+    "provider": "AKShare / 深圳证券交易所",
+    "parameters": {
+      "date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:45:04.558308+08:00",
+    "status": "ok",
+    "rows": 14,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "29e9d33453a5a79695cf58c7e1f3f16d9ee148e4e58a3adb40140f1d49ada0fe",
+    "finished_at": "2026-12-14T23:45:07.494561+08:00"
+  },
+  "price_002892": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002892",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:07.607759+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "d3ea4d75576e1d67ddf4e06eebc76b32521a489820a9c1e058015cc4042d145d",
+    "finished_at": "2026-12-14T23:45:13.406617+08:00"
+  },
+  "price_002897": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002897",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:13.406871+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "a686e12f73bf412a2e705c37664b6c64b49f848765128f2bbf1dec461888ff2b",
+    "finished_at": "2026-12-14T23:45:17.833639+08:00"
+  },
+  "price_002902": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002902",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:17.833906+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "83c8da319babca20c82279a9163bbeff9ea78d3bae28872d082567363901a7df",
+    "finished_at": "2026-12-14T23:45:22.941334+08:00"
+  },
+  "price_002903": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002903",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:22.941587+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "58de781b6089819f31a1f301ea95743150f5b2d5d6d8465bd05e3f1e50c0a943",
+    "finished_at": "2026-12-14T23:45:28.226395+08:00"
+  },
+  "price_002905": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002905",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:28.226684+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "495ca4780671fae750f34bff80ab6c907ad78e543248462f39364e5654fb6a57",
+    "finished_at": "2026-12-14T23:45:32.899585+08:00"
+  },
+  "price_002913": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002913",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:32.899875+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "b238c2e56ea24cdd58141c65a8ed943e0aee2959bd3d3ad3520653c381e4d1e1",
+    "finished_at": "2026-12-14T23:45:38.715074+08:00"
+  },
+  "price_002916": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002916",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:38.715400+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "70d7ed8b2afd2e69bcf4f00720b44e95a125e5528415da4b7906aa940a465f0a",
+    "finished_at": "2026-12-14T23:45:43.148912+08:00"
+  },
+  "price_002921": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002921",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:43.149250+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "dec084bb28d403d891666d6a52bfed8b9a4c9e171902f5bf73b3e753fabb872f",
+    "finished_at": "2026-12-14T23:45:47.575286+08:00"
+  },
+  "price_002929": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002929",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:47.575604+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "3bebe97e86b010a6c845f061f57b64d17276ac3faf54d3b738ace718775f00b9",
+    "finished_at": "2026-12-14T23:45:52.020553+08:00"
+  },
+  "price_002930": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002930",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:52.020871+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "5bd228d711184ac42c0006954f9a6b83db146725070f3c94f51ce4633539c947",
+    "finished_at": "2026-12-14T23:45:56.472374+08:00"
+  },
+  "price_002931": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002931",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:45:56.472728+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "9ad08b78ad131e8642c8df7c805f40a8077098052a3a6baccdcc4116d2366810",
+    "finished_at": "2026-12-14T23:46:00.919735+08:00"
+  },
+  "price_002938": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002938",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:00.920123+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "dcf7a6278fb5f5eeca03ca0beb32e19a42883090c6a8c2a138bf0cc7b82730bc",
+    "finished_at": "2026-12-14T23:46:05.352310+08:00"
+  },
+  "price_002943": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002943",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:05.352661+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "99629408e44494cb2c2bc55c2f222454de9a4f6082b74473f7a7b182ca879886",
+    "finished_at": "2026-12-14T23:46:09.800333+08:00"
+  },
+  "price_002947": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002947",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:09.800696+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "39d5a14968ae322ff6bf8df7a0da43534bf5d87bc8c8027729a916e42dd8ee01",
+    "finished_at": "2026-12-14T23:46:14.230025+08:00"
+  },
+  "price_002957": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002957",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:14.230449+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "752a975ca7307b02f20bf546fa73cc6ee66c45a5c9cd66621446a94ba8fafb50",
+    "finished_at": "2026-12-14T23:46:18.663482+08:00"
+  },
+  "price_002963": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002963",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:18.663855+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "ffc1fdccb15a8a2d9a34228889e359446df9d6865afb6ad9ac69c39f9f9fc8a5",
+    "finished_at": "2026-12-14T23:46:23.103984+08:00"
+  },
+  "price_002971": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002971",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:23.104429+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "ef8628b93511c1cd0c9c70c45cf78707d46eaad9e77444204b72ece76eb151df",
+    "finished_at": "2026-12-14T23:46:27.530647+08:00"
+  },
+  "price_002972": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002972",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:27.531041+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "a4fdf420667eaf528cc552b293bc00ba951168b397e4b3b70873425a4f416d40",
+    "finished_at": "2026-12-14T23:46:31.993985+08:00"
+  },
+  "price_002975": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002975",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:31.994448+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "81fcbcd0543c421e69cb22265fbd597c80568d9027b131e26861dfd0686c1557",
+    "finished_at": "2026-12-14T23:46:36.424184+08:00"
+  },
+  "price_002979": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002979",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:36.424640+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "bd8684b2ef34d7873916d87e5e19dc1fc2fdb27ee8df8c46f7c1720667f1cc22",
+    "finished_at": "2026-12-14T23:46:40.835896+08:00"
+  },
+  "price_002980": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002980",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:40.836384+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "1dd189e03e91e94cd5c21584dbd3a54646581ec3f9799a8ef96baf5c6c6a4d17",
+    "finished_at": "2026-12-14T23:46:45.262642+08:00"
+  },
+  "price_002988": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002988",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:45.263144+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "0daafecb2103cab24d124c5fa6f4394bf65ebfce0772c7bd023d9de7b0c08dc4",
+    "finished_at": "2026-12-14T23:46:49.719486+08:00"
+  },
+  "price_002990": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz002990",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:49.719960+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "70104a6a6fb08e36ee273ec46044cff55ec47cf6cdfdc75c359789f94c3d6526",
+    "finished_at": "2026-12-14T23:46:54.151645+08:00"
+  },
+  "price_003005": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003005",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:54.152160+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "a556a9072bcef7f13afb6e815fb63483dcf0d4255373f3bbc868e915852b5d47",
+    "finished_at": "2026-12-14T23:46:58.585559+08:00"
+  },
+  "price_003007": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003007",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:46:58.586039+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "52e055a51bbe0c02ab85f2f859f1a5d462e5c10297a1140454b0988b9c16555e",
+    "finished_at": "2026-12-14T23:47:03.024853+08:00"
+  },
+  "price_003018": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003018",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:03.025407+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "3f74551edf205d6ef08a710e4eee9b890f5bf46cbf49057631fb9ad6777961d3",
+    "finished_at": "2026-12-14T23:47:07.451611+08:00"
+  },
+  "price_003019": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003019",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:07.452143+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "c9878fc7b066e8a30d07fb7cd08977a61f3147b4a3ed8e4a7b2e0dfc3700c918",
+    "finished_at": "2026-12-14T23:47:11.892267+08:00"
+  },
+  "price_003021": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003021",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:11.892750+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "665489e3ed6e530dda325283a445c7ae658e7551080252fd33d06462305dc167",
+    "finished_at": "2026-12-14T23:47:16.867255+08:00"
+  },
+  "price_003026": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003026",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:16.867802+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "bdd5e4ae5ab71f00e7b6e48a28bde3f8968dbc08497074235c9b157662121f13",
+    "finished_at": "2026-12-14T23:47:21.313546+08:00"
+  },
+  "price_003029": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003029",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:21.314126+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "eb10292cbe962ab281cf55e1946ec20fe835d99ec549cfe5c3b5f8b57fc0a2cf",
+    "finished_at": "2026-12-14T23:47:25.753009+08:00"
+  },
+  "price_003031": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003031",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:25.753597+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "fb51d839ba2cccc05ef1d4f4ed3a690041b9c539c5d59608a3ead608245d3031",
+    "finished_at": "2026-12-14T23:47:30.201630+08:00"
+  },
+  "price_003033": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003033",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:30.202239+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "1b481772e0a59386142e18f6b05649d1d47fb0874ca2bc046a81ff76c374b31f",
+    "finished_at": "2026-12-14T23:47:34.644357+08:00"
+  },
+  "price_003036": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003036",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:34.644939+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "214a6b2f6fc4830b2bfa25767247fb8af56de1204c80f979fb256bd0d1bc6e30",
+    "finished_at": "2026-12-14T23:47:39.092174+08:00"
+  },
+  "price_003043": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz003043",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:39.092781+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "78ba15cad2c22276fbee35799f21b81c8b00149195fac7b82036a6194ebb9338",
+    "finished_at": "2026-12-14T23:47:43.532204+08:00"
+  },
+  "price_600071": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600071",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:43.532779+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "8332e0c978b57c4aea5249ecac0ebe9f3b468a5cc159d89a151ba4ceb1999a5a",
+    "finished_at": "2026-12-14T23:47:48.158745+08:00"
+  },
+  "price_600095": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600095",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:48.159429+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "a3221790d5b1fdaacdce56756c9648ec8a83656427a6328e1a82eeb6c32001ec",
+    "finished_at": "2026-12-14T23:47:52.722060+08:00"
+  },
+  "price_600105": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600105",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:52.723609+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "4047591906aeb2e19ed2fa347d0e6e655ef358c3eb942f30c0440d7b7339a9a8",
+    "finished_at": "2026-12-14T23:47:57.290904+08:00"
+  },
+  "price_600114": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600114",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:47:57.291601+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "75b8c1ab2199a9a16fbace2f4604c7fa0a3846504b675409aef4cd122ef23dcb",
+    "finished_at": "2026-12-14T23:48:01.823404+08:00"
+  },
+  "price_600162": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600162",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:01.824067+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "e1b42c6bae78b563f66279f256d0229cc1e15e36539dc0e9c99dc2db0579c452",
+    "finished_at": "2026-12-14T23:48:06.367425+08:00"
+  },
+  "price_600165": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600165",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:06.368048+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "d70ca99a87242a9c91528d0c50e1aad10579573d173ba9c48a624487bf45d53c",
+    "finished_at": "2026-12-14T23:48:10.902660+08:00"
+  },
+  "price_600176": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600176",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:10.903356+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "865941ac881618035fc3de3fb000cdd5eb02ef7137bc1853463ebcda526045b3",
+    "finished_at": "2026-12-14T23:48:15.984560+08:00"
+  },
+  "price_600183": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600183",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:15.985231+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "6214f528889d6026708d936e0656ae9a4b6feeb568c851833a5bab6d7ec1cfce",
+    "finished_at": "2026-12-14T23:48:20.522259+08:00"
+  },
+  "price_600186": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600186",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:20.522950+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "8da37ba0f770b11733ff63b97c7792351891d40cd4149a19e4f6590267e1b522",
+    "finished_at": "2026-12-14T23:48:25.056229+08:00"
+  },
+  "price_600206": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600206",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:25.056890+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "139b985358943d5b5bea6d3c954c2b9ea17c83179a59d95cfffbca7b7caac2cb",
+    "finished_at": "2026-12-14T23:48:29.582608+08:00"
+  },
+  "price_600222": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600222",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:29.583308+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "e4b40ffad1164205421c604e324936615b8f3fd6728da6077348fbb6f10bfeb8",
+    "finished_at": "2026-12-14T23:48:34.122191+08:00"
+  },
+  "price_600246": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600246",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:34.122893+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "b32d7f0ac8034f9ccf6957808500713bcf79ccbd06967d847dea55af11a305eb",
+    "finished_at": "2026-12-14T23:48:38.630691+08:00"
+  },
+  "price_600330": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600330",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:38.631418+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "a83b83b9129a1711218413bf7257b538883edeab831743d893653610c00c3509",
+    "finished_at": "2026-12-14T23:48:43.141851+08:00"
+  },
+  "price_600345": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600345",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:43.142727+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "e46516cf9301ea6158b5ce23e14c3efa73658f2c2cf662eadba9c4d4e7ef03ad",
+    "finished_at": "2026-12-14T23:48:47.661602+08:00"
+  },
+  "price_600353": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600353",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:47.662364+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "f92c72f4eef363f424c43577eb00d5c2814477d572aa7cd282baeacdaf678b93",
+    "finished_at": "2026-12-14T23:48:52.160920+08:00"
+  },
+  "price_600367": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600367",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:52.161713+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "7a7ee07aee75ea656a31229868d37afa48dd477fc67e7dd49d9f8e46c50b814c",
+    "finished_at": "2026-12-14T23:48:56.674807+08:00"
+  },
+  "price_600371": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600371",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:48:56.675586+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "a4371122fb7f7d78abca6c2ce0c092babd6137b749771b3a8179a24b9a2d2e77",
+    "finished_at": "2026-12-14T23:49:02.052272+08:00"
+  },
+  "price_600378": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600378",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:02.053058+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "91015d617d26b9a106d46129daced22e393746f07fd65037f79e5421bbe78c17",
+    "finished_at": "2026-12-14T23:49:06.587544+08:00"
+  },
+  "price_600381": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600381",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:06.588332+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "6d9ae2c42481dfd9a964da4aa44de838045ba4aeedb385b7a42daf9e9ee38c14",
+    "finished_at": "2026-12-14T23:49:11.102028+08:00"
+  },
+  "price_600410": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600410",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:11.102841+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "e4497ba308eacd2540538f51e52aad2a1f5816baef4d6422e036f27182a9485a",
+    "finished_at": "2026-12-14T23:49:15.613389+08:00"
+  },
+  "price_600446": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600446",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:15.614163+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "2b6691812fcac67d9b5b818ceba478e306c282db94758f33573d38f65046a262",
+    "finished_at": "2026-12-14T23:49:20.625811+08:00"
+  },
+  "price_600460": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600460",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:20.626652+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "a57ceb051f7c3faa3a3c28ecf1895c069a615f915e60740a98667dd5feaba905",
+    "finished_at": "2026-12-14T23:49:25.144557+08:00"
+  },
+  "price_600467": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600467",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:25.145406+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "9162b1c02433e18423d5a1d9bf6b64531c35c0c005f30d99a8b5a9b4986e86b3",
+    "finished_at": "2026-12-14T23:49:29.713374+08:00"
+  },
+  "price_600487": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600487",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:29.714276+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "cd2b3c6b25e6e5285314f1e21306c9098e5c4a8a2c5eed4f8e368f63697ebeaf",
+    "finished_at": "2026-12-14T23:49:34.238189+08:00"
+  },
+  "price_600498": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600498",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:34.238999+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "6fbeb1a1abe5c5b96090e0fe44243534a2d30e620fea9498c40008c5a0422c06",
+    "finished_at": "2026-12-14T23:49:38.761713+08:00"
+  },
+  "price_600525": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600525",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:38.762558+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "3e2158b04e22198341be9f9d3fe03fbabdd2a25736abcba1e6cd2964f183fd03",
+    "finished_at": "2026-12-14T23:49:43.263581+08:00"
+  },
+  "price_600536": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600536",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:43.264451+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "706780fbf04610a61813d35ad7604eeecb0e684de845aafcbc8fd6a556148f16",
+    "finished_at": "2026-12-14T23:49:47.771299+08:00"
+  },
+  "price_600545": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600545",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:47.772178+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "b1c5782cbcf324d0a47edb77d7f3d0a5a450f9fdc8fdbb3db0265868f9c9d015",
+    "finished_at": "2026-12-14T23:49:52.281174+08:00"
+  },
+  "price_600552": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600552",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 10
+    },
+    "fetched_at": "2026-12-14T23:49:52.282001+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "c2b68fba54f67c707a6f089b06a4fbbf119d8f17d71d5767f8ec9c6353313b38",
+    "finished_at": "2026-12-14T23:49:56.788351+08:00"
+  },
+  "price_600560": {
+    "function": "stock_zh_a_hist_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh600560",
+      "start_date": "20261201",
+      "end_date": "20261201",
+      "adjust": "",
+      "timeout": 8.817526456999985
+    },
+    "fetched_at": "2026-12-14T23:49:56.789280+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "9e887a951d41e9fcc26aa88e1fa6563b3a4086ee14fc768ce8edbe44b33ce109",
+    "finished_at": "2026-12-14T23:50:01.302440+08:00"
+  },
+  "index_sh000001": {
+    "function": "stock_zh_index_daily_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "symbol": "sh000001",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:01.323520+08:00",
+    "status": "error",
+    "rows": null,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "error": "requests.exceptions.ConnectionError",
+    "finished_at": "2026-12-14T23:50:04.934159+08:00"
+  },
+  "index_retry_sh000001": {
+    "function": "stock_zh_index_daily_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "symbol": "sh000001",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:04.935183+08:00",
+    "status": "error",
+    "rows": null,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "error": "requests.exceptions.ConnectionError",
+    "finished_at": "2026-12-14T23:50:08.045695+08:00"
+  },
+  "index_fallback_sh000001": {
+    "function": "stock_zh_index_daily_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sh000001",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:08.046756+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "94e316ab75c574cd2dd701367fe20f89b1aa8750b332e3978945f45e84b93980",
+    "finished_at": "2026-12-14T23:50:11.562634+08:00"
+  },
+  "index_sz399001": {
+    "function": "stock_zh_index_daily_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "symbol": "sz399001",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:11.563994+08:00",
+    "status": "error",
+    "rows": null,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "error": "requests.exceptions.ConnectionError",
+    "finished_at": "2026-12-14T23:50:15.600752+08:00"
+  },
+  "index_retry_sz399001": {
+    "function": "stock_zh_index_daily_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "symbol": "sz399001",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:15.601813+08:00",
+    "status": "error",
+    "rows": null,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "error": "requests.exceptions.ConnectionError",
+    "finished_at": "2026-12-14T23:50:18.699044+08:00"
+  },
+  "index_fallback_sz399001": {
+    "function": "stock_zh_index_daily_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz399001",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:18.700076+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "6b087e8dbc95f6c84fa5c3d4499c97e278b193fc7b8f22bbc1fe475d7c6f6c9c",
+    "finished_at": "2026-12-14T23:50:22.690497+08:00"
+  },
+  "index_sz399006": {
+    "function": "stock_zh_index_daily_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "symbol": "sz399006",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:22.691474+08:00",
+    "status": "error",
+    "rows": null,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "error": "requests.exceptions.ConnectionError",
+    "finished_at": "2026-12-14T23:50:26.411578+08:00"
+  },
+  "index_retry_sz399006": {
+    "function": "stock_zh_index_daily_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "symbol": "sz399006",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:26.412676+08:00",
+    "status": "error",
+    "rows": null,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "error": "requests.exceptions.ConnectionError",
+    "finished_at": "2026-12-14T23:50:29.572820+08:00"
+  },
+  "index_fallback_sz399006": {
+    "function": "stock_zh_index_daily_tx",
+    "provider": "AKShare / 腾讯",
+    "parameters": {
+      "symbol": "sz399006",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:29.573934+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "1ddc483b36298a3aacb432a7169f175ca1ced0a02efbd3705c13aca609ed15c5",
+    "finished_at": "2026-12-14T23:50:33.095691+08:00"
+  },
+  "index_csi932000": {
+    "function": "stock_zh_index_daily_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "symbol": "csi932000",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:33.096706+08:00",
+    "status": "error",
+    "rows": null,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "error": "requests.exceptions.ConnectionError",
+    "finished_at": "2026-12-14T23:50:37.136406+08:00"
+  },
+  "index_retry_csi932000": {
+    "function": "stock_zh_index_daily_em",
+    "provider": "AKShare / 东方财富",
+    "parameters": {
+      "symbol": "csi932000",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:37.137586+08:00",
+    "status": "error",
+    "rows": null,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "error": "requests.exceptions.ConnectionError",
+    "finished_at": "2026-12-14T23:50:40.893646+08:00"
+  },
+  "index_official_csi932000": {
+    "function": "stock_zh_index_hist_csindex",
+    "provider": "AKShare / 中证指数官网",
+    "parameters": {
+      "symbol": "932000",
+      "start_date": "20261201",
+      "end_date": "20261201"
+    },
+    "fetched_at": "2026-12-14T23:50:40.894763+08:00",
+    "status": "ok",
+    "rows": 1,
+    "missing_fields": [],
+    "documentation": "https://akshare.akfamily.xyz/data/stock/stock.html",
+    "raw_format": "AKShare返回表（非原始HTTP响应）",
+    "requested_trade_date": "20261201",
+    "sha256": "5d5913954c244904d261026192086c2593c58fc54aab62c1bc6ed4efdf90a0ad",
+    "finished_at": "2026-12-14T23:50:47.490540+08:00"
+  }
+}
