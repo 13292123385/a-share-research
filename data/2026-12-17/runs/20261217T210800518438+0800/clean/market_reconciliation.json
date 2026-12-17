@@ -1,0 +1,59 @@
+{
+  "trade_date": "2026-12-17",
+  "status": "differences_found",
+  "expected_count": 5582,
+  "observed_count": 5583,
+  "missing_codes": [
+    "920113"
+  ],
+  "unexpected_codes": [
+    "002717",
+    "688496"
+  ],
+  "duplicate_codes": [],
+  "unavailable_rosters": [],
+  "exchanges": {
+    "sh_main": {
+      "expected": 1700,
+      "observed": 1700,
+      "missing_codes": []
+    },
+    "sh_star": {
+      "expected": 618,
+      "observed": 618,
+      "missing_codes": []
+    },
+    "sz": {
+      "expected": 2905,
+      "observed": 2905,
+      "missing_codes": []
+    },
+    "bj": {
+      "expected": 359,
+      "observed": 358,
+      "missing_codes": [
+        "920113"
+      ]
+    }
+  },
+  "all_market_verified": false,
+  "note": "官方当前上市名单核对代码覆盖，不独立证明每只行情日期/收盘时点；停牌仍应保留且不能把缺失当平盘",
+  "szse_turnover_check": {
+    "status": "within_tolerance",
+    "date_basis": "官方接口请求日期；返回表无独立日期列",
+    "tolerance": 0.005,
+    "official_yuan": 727934136942.93,
+    "snapshot_yuan": 727114673284.0,
+    "relative_difference": 0.0011257387411057762
+  },
+  "initial_missing_codes": [
+    "301661",
+    "689009",
+    "920113"
+  ],
+  "daily_supplement_codes": [
+    "301661",
+    "689009"
+  ],
+  "archived_roster_sources": {}
+}
