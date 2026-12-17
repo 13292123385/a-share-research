@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "universe": "cn_main_board",
+  "universe_label": "沪深主板A股",
+  "trade_date": "2026-12-17",
+  "session": "close",
+  "run_id": "20261217T150327181173+0800",
+  "fetched_at": "2026-12-17T15:03:27.181173+08:00",
+  "status": "complete",
+  "units": {
+    "成交量": "股",
+    "成交额": "元",
+    "总市值": "元",
+    "流通市值": "元",
+    "换手率": "%",
+    "涨跌幅": "%",
+    "最新价": "元/股"
+  },
+  "source": "Tencent qt.gtimg.cn; official SSE/SZSE/BSE rosters",
+  "coverage": {
+    "status": "matched",
+    "expected_count": 3193,
+    "observed_count": 3193,
+    "missing_codes": [],
+    "unexpected_codes": [],
+    "duplicate_codes": [],
+    "unavailable_rosters": []
+  },
+  "quality": {
+    "invalid_codes": [],
+    "stale_codes": [],
+    "suspended_codes": [
+      "600180",
+      "603213",
+      "603359"
+    ],
+    "missing_fields": {},
+    "required_fields": [
+      "最新价",
+      "昨收",
+      "今开",
+      "最高",
+      "最低",
+      "涨跌额",
+      "涨跌幅",
+      "成交量",
+      "成交额"
+    ],
+    "nullable_fields": [
+      "市净率",
+      "市盈率",
+      "总市值",
+      "换手率",
+      "流通市值"
+    ],
+    "issues": [
+      "估值等非必需字段缺失保留null；完整表示名单和必需行情字段通过本次校验，不代表独立审计。"
+    ]
+  },
+  "request_errors": {},
+  "records": 3193,
+  "expected_count": 3193,
+  "finished_at": "2026-12-17T15:03:52.212562+08:00",
+  "snapshot_sha256": "39178b8b0261ede7291972851ad37908c2d8af1ef388ddec6ad63235e1fd0979",
+  "snapshot_file": "snapshot.json",
+  "run_path": "snapshot-data/2026-12-17/close/runs/20261217T150327181173+0800"
+}
