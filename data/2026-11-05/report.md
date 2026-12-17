@@ -1,11 +1,11 @@
 # 2026-11-05 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-09T20:52:08.496174+08:00
+状态：partial；抓取时间：2026-12-17T08:11:55.805348+08:00
 
 采集范围：historical_pools_candidate_prices_indices；采集状态：partial；研究状态：limited
 
 ## 已验证数据（仅指公开接口指定日期返回值，不代表审计或可成交）
-{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-05", "open": 3646.57, "close": 3689.91, "high": 3701.59, "low": 3646.57, "volume": 571291638, "amount": 979711778222.0}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-05T00:00:00.000", "open": 11216.81, "close": 11471.09, "high": 11613.4, "low": 11215.48, "amount": 672558794.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-05T00:00:00.000", "open": 2493.73, "close": 2566.8, "high": 2625.98, "low": 2493.67, "amount": 225321557.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-05T00:00:00.000", "close": 2785.55, "source": "中证指数官网", "index_code": "932000"}]}
+{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-05", "open": 3646.57, "close": 3689.91, "high": 3701.59, "low": 3646.57, "volume": 571291638, "amount": 979711778222.0}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-05", "open": 11216.81, "close": 11471.09, "high": 11613.4, "low": 11215.48, "volume": 672558794, "amount": 1138241322280.09}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-05T00:00:00.000", "open": 2493.73, "close": 2566.8, "high": 2625.98, "low": 2493.67, "amount": 225321557.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-05T00:00:00.000", "close": 2785.55, "source": "中证指数官网", "index_code": "932000"}]}
 
 ## 估算值
 {}
@@ -40,9 +40,7 @@
 - broken: error，行数=None
 - limit_down: error，行数=None
 - index_sh000001: ok，行数=1
-- index_sz399001: error，行数=None
-- index_retry_sz399001: error，行数=None
-- index_fallback_sz399001: ok，行数=1
+- index_sz399001: ok，行数=1
 - index_sz399006: error，行数=None
 - index_retry_sz399006: error，行数=None
 - index_fallback_sz399006: ok，行数=1
