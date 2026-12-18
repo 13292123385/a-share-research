@@ -1,23 +1,27 @@
 # 2026-11-25 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-11T07:53:10.208501+08:00
+状态：partial；抓取时间：2026-12-19T05:11:18.639438+08:00
 
 采集范围：closing_snapshot；采集状态：partial；研究状态：limited
 
 ## 已验证数据（仅指公开接口指定日期返回值，不代表审计或可成交）
-{"mainboard_limit_up_count": 46, "mainboard_height": 5.0, "first_board_candidates": 33, "all_day_one_word_excluded": 3, "one_word_unknown": 0, "broken_count": 30, "limit_down_count": 42, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-25", "open": 3522.59, "close": 3476.47, "high": 3526.34, "low": 3468.65, "volume": 472561427, "amount": 652709381596.1}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-25", "open": 10272.19, "close": 10086.36, "high": 10402.35, "low": 10086.36, "volume": 557518977, "amount": 730388152608.18}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-25T00:00:00.000", "open": 2233.18, "close": 2183.58, "high": 2274.18, "low": 2183.58, "amount": 160652775.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-25T00:00:00.000", "close": 2345.15, "source": "中证指数官网", "index_code": "932000"}]}
+{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-25", "open": 3522.59, "close": 3476.47, "high": 3526.34, "low": 3468.65, "volume": 472561427, "amount": 652709381596.1}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-25", "open": 10272.19, "close": 10086.36, "high": 10402.35, "low": 10086.36, "volume": 557518977, "amount": 730388152608.18}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-25", "open": 2233.18, "close": 2183.58, "high": 2274.18, "low": 2183.58, "volume": 170366194, "amount": 359506681684.77}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-25", "open": 2423.74, "close": 2345.15, "high": 2472.02, "low": 2343.67, "volume": 289413400, "amount": 299389112130.0}]}
 
 ## 估算值
 {"market": {"up": 561, "down": 4384, "flat": 410, "turnover_yuan": 1325934987156.0, "records": 5355, "unknown_direction": 0, "unknown_amount": 0, "source": "新浪", "scope": "沪深北候选范围（以官方名单核验结果为准）", "note": "收盘后实时快照汇总；分页完整性和行情日期未获独立验证，可能含停牌平盘"}}
 
 ## 一进二
-{"status": "observation_only", "denominator": 20, "promoted_count": 4, "broken_count": 0, "observation_rate": 0.2, "verified_tradable_rate": null}
+{"status": "missing_dependency", "observation_rate": null, "verified_tradable_rate": null}
 
 观察样本仅排除已知一字板，T字/短暂开板不保证成交。实际可交易晋级率与真实策略收益均缺失。
 
 ## 缺失数据
 - 行情与官方名单代码覆盖不一致或无法核验，详见market_reconciliation
 - 深圳A股成交额交叉核验未通过或不可比较
+- limit_up:empty_unverified
+- yesterday_pool:empty_unverified
+- broken:empty_unverified
+- limit_down:empty_unverified
 
 ## 候选股价格覆盖
 {"historical_available": 0, "historical_fetched": 0, "reused": 0, "missing_codes": [], "budget_seconds": 420, "note": "首板优先；历史价格为不复权日线，不能证明实际成交；实时快照仍为未独立核验估算"}
@@ -32,17 +36,14 @@
 
 ## 接口状态
 - calendar: ok，行数=8797
-- limit_up: ok，行数=51
-- yesterday_pool: ok，行数=55
-- broken: ok，行数=30
-- limit_down: ok，行数=43
+- limit_up: empty_unverified，行数=0
+- yesterday_pool: empty_unverified，行数=0
+- broken: empty_unverified，行数=0
+- limit_down: empty_unverified，行数=0
 - official_szse_summary: error，行数=None
 - official_szse_summary_retry: ok，行数=14
 - index_sh000001: ok，行数=1
 - index_sz399001: ok，行数=1
-- index_sz399006: error，行数=None
-- index_retry_sz399006: error，行数=None
-- index_fallback_sz399006: ok，行数=1
+- index_sz399006: ok，行数=1
 - index_csi932000: error，行数=None
-- index_retry_csi932000: error，行数=None
-- index_official_csi932000: ok，行数=1
+- index_retry_csi932000: ok，行数=1
