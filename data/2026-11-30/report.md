@@ -1,11 +1,11 @@
 # 2026-11-30 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-19T21:17:42.712902+08:00
+状态：partial；抓取时间：2026-12-23T22:43:56.962129+08:00
 
 采集范围：closing_snapshot；采集状态：partial；研究状态：limited
 
 ## 已验证数据（仅指公开接口指定日期返回值，不代表审计或可成交）
-{"broken_count": 28, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-30", "open": 3600.54, "close": 3674.49, "high": 3674.49, "low": 3592.51, "volume": 643970960, "amount": 1094820262234.3}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-30T00:00:00.000", "open": 10853.29, "close": 11153.74, "high": 11178.3, "low": 10708.01, "amount": 768758791.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-30T00:00:00.000", "open": 2442.59, "close": 2542.18, "high": 2556.16, "low": 2392.07, "amount": 251285653.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-30T00:00:00.000", "close": 2645.09, "source": "中证指数官网", "index_code": "932000"}]}
+{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-30", "open": 3600.54, "close": 3674.49, "high": 3674.49, "low": 3592.51, "volume": 643970960, "amount": 1094820262234.3}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-30T00:00:00.000", "open": 10853.29, "close": 11153.74, "high": 11178.3, "low": 10708.01, "amount": 768758791.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-30T00:00:00.000", "open": 2442.59, "close": 2542.18, "high": 2556.16, "low": 2392.07, "amount": 251285653.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-30T00:00:00.000", "close": 2645.09, "source": "中证指数官网", "index_code": "932000"}]}
 
 ## 估算值
 {"market": {"up": 4958, "down": 525, "flat": 98, "turnover_yuan": 2347071395698.0, "records": 5581, "unknown_direction": 0, "unknown_amount": 0, "source": "新浪", "scope": "沪深北候选范围（以官方名单核验结果为准）", "note": "收盘后实时快照汇总；分页完整性和行情日期未获独立验证，可能含停牌平盘"}}
@@ -17,14 +17,16 @@
 
 ## 缺失数据
 - 首板后续跟踪存在历史名单或价格缺失，详见followup
-- limit_up:schema_error
+- limit_up:empty_unverified
+- yesterday_pool:empty_unverified
+- broken:empty_unverified
 - limit_down:empty_unverified
 
 ## 候选股价格覆盖
 {"historical_available": 0, "historical_fetched": 0, "reused": 0, "missing_codes": [], "budget_seconds": 420, "note": "首板优先；历史价格为不复权日线，不能证明实际成交；实时快照仍为未独立核验估算"}
 
 ## 前两交易日首板后续跟踪
-{"rows": 334, "prices_available": 271, "missing_archive_dates": [], "missing_price_codes": ["603386", "603396", "603400", "603407", "603421", "603459", "603496", "603586", "603608", "603626", "603629", "603636", "603650", "603655", "603661", "603663", "603667", "603679", "603680", "603683", "603687", "603688", "603690", "603703", "603722", "603738", "603739", "603757", "603773", "603800", "603859", "603893", "603895", "603901", "603912", "603917", "603918", "603927", "603929", "603931", "603936", "603938", "603950", "603955", "603956", "603978", "603986", "603990", "603997", "605058", "605111", "605118", "605168", "605178", "605208", "605255", "605289", "605318", "605358", "605376", "605389", "605398", "605588"], "budget_seconds": 300, "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"}
+{"rows": 334, "prices_available": 266, "missing_archive_dates": [], "missing_price_codes": ["603337", "603358", "603373", "603375", "603380", "603386", "603396", "603400", "603407", "603421", "603459", "603496", "603586", "603608", "603626", "603629", "603636", "603650", "603655", "603661", "603663", "603667", "603679", "603680", "603683", "603687", "603688", "603690", "603703", "603722", "603738", "603739", "603757", "603773", "603800", "603859", "603893", "603895", "603901", "603912", "603917", "603918", "603927", "603929", "603931", "603936", "603938", "603950", "603955", "603956", "603978", "603986", "603990", "603997", "605058", "605111", "605118", "605168", "605178", "605208", "605255", "605289", "605318", "605358", "605376", "605389", "605398", "605588"], "budget_seconds": 300, "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"}
 
 ## 市场交叉核验
 {"trade_date": "2026-11-30", "status": "code_coverage_matched", "expected_count": 5581, "observed_count": 5581, "missing_codes": [], "unexpected_codes": [], "duplicate_codes": [], "unavailable_rosters": [], "exchanges": {"sh_main": {"expected": 1700, "observed": 1700, "missing_codes": []}, "sh_star": {"expected": 619, "observed": 619, "missing_codes": []}, "sz": {"expected": 2905, "observed": 2905, "missing_codes": []}, "bj": {"expected": 357, "observed": 357, "missing_codes": []}}, "all_market_verified": false, "note": "官方当前上市名单核对代码覆盖，不独立证明每只行情日期/收盘时点；停牌仍应保留且不能把缺失当平盘", "szse_turnover_check": {"status": "within_tolerance", "date_basis": "官方接口请求日期；返回表无独立日期列", "tolerance": 0.005, "official_yuan": 1230719617692.4, "snapshot_yuan": 1228858333435.0, "relative_difference": 0.0015123544230893236}, "initial_missing_codes": [], "daily_supplement_codes": [], "archived_roster_sources": {"sh_main": "20261130T194252290958+0800/raw/official_roster_sh_main.json", "sh_star": "20261130T194252290958+0800/raw/official_roster_sh_star.json", "sz": "20261130T194252290958+0800/raw/official_roster_sz_retry1.json", "bj": "20261130T194252290958+0800/raw/official_roster_bj.json"}}
@@ -33,9 +35,9 @@
 
 ## 接口状态
 - calendar: ok，行数=8797
-- limit_up: schema_error，行数=226
-- yesterday_pool: ok，行数=417
-- broken: ok，行数=34
+- limit_up: empty_unverified，行数=0
+- yesterday_pool: empty_unverified，行数=0
+- broken: empty_unverified，行数=0
 - limit_down: empty_unverified，行数=0
 - official_szse_summary: error，行数=None
 - official_szse_summary_retry: ok，行数=14
@@ -102,11 +104,6 @@
 - price_603316: ok，行数=1
 - price_603319: ok，行数=1
 - price_603322: ok，行数=1
-- price_603337: ok，行数=1
-- price_603358: ok，行数=1
-- price_603373: ok，行数=1
-- price_603375: ok，行数=1
-- price_603380: ok，行数=1
 - index_sh000001: ok，行数=1
 - index_sz399001: error，行数=None
 - index_retry_sz399001: error，行数=None
