@@ -1,21 +1,24 @@
 # 2026-12-02 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-21T02:30:06.334424+08:00
+状态：partial；抓取时间：2026-12-25T07:30:33.769818+08:00
 
 采集范围：closing_snapshot；采集状态：partial；研究状态：limited
 
 ## 已验证数据（仅指公开接口指定日期返回值，不代表审计或可成交）
-{"mainboard_limit_up_count": 73, "mainboard_height": 6.0, "first_board_candidates": 61, "all_day_one_word_excluded": 5, "one_word_unknown": 0, "broken_count": 26, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-12-02", "open": 3655.25, "close": 3667.76, "high": 3682.58, "low": 3649.23, "volume": 478782352, "amount": 835437352073.0}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-12-02T00:00:00.000", "open": 11046.89, "close": 11062.43, "high": 11140.06, "low": 10946.99, "amount": 621285886.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-12-02T00:00:00.000", "open": 2485.8, "close": 2484.3, "high": 2513.28, "low": 2448.14, "amount": 195862199.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-12-02T00:00:00.000", "close": 2652.07, "source": "中证指数官网", "index_code": "932000"}]}
+{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-12-02T00:00:00.000", "open": 3655.25, "close": 3667.76, "high": 3682.58, "low": 3649.23, "amount": 478782352.0}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-12-02T00:00:00.000", "open": 11046.89, "close": 11062.43, "high": 11140.06, "low": 10946.99, "amount": 621285886.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-12-02T00:00:00.000", "open": 2485.8, "close": 2484.3, "high": 2513.28, "low": 2448.14, "amount": 195862199.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-12-02T00:00:00.000", "close": 2652.07, "source": "中证指数官网", "index_code": "932000"}]}
 
 ## 估算值
 {"market": {"up": 3803, "down": 1598, "flat": 181, "turnover_yuan": 1834865327686.0, "records": 5582, "unknown_direction": 0, "unknown_amount": 0, "source": "新浪", "scope": "沪深北候选范围（以官方名单核验结果为准）", "note": "收盘后实时快照汇总；分页完整性和行情日期未获独立验证，可能含停牌平盘"}}
 
 ## 一进二
-{"status": "observation_only", "denominator": 39, "promoted_count": 6, "broken_count": 2, "observation_rate": 0.15384615384615385, "verified_tradable_rate": null}
+{"status": "missing_dependency", "observation_rate": null, "verified_tradable_rate": null}
 
 观察样本仅排除已知一字板，T字/短暂开板不保证成交。实际可交易晋级率与真实策略收益均缺失。
 
 ## 缺失数据
+- limit_up:empty_unverified
+- yesterday_pool:empty_unverified
+- broken:empty_unverified
 - limit_down:empty_unverified
 
 ## 候选股价格覆盖
@@ -31,13 +34,15 @@
 
 ## 接口状态
 - calendar: ok，行数=8797
-- limit_up: ok，行数=85
-- yesterday_pool: ok，行数=65
-- broken: ok，行数=29
+- limit_up: empty_unverified，行数=0
+- yesterday_pool: empty_unverified，行数=0
+- broken: empty_unverified，行数=0
 - limit_down: empty_unverified，行数=0
 - official_szse_summary: error，行数=None
 - official_szse_summary_retry: ok，行数=14
-- index_sh000001: ok，行数=1
+- index_sh000001: error，行数=None
+- index_retry_sh000001: error，行数=None
+- index_fallback_sh000001: ok，行数=1
 - index_sz399001: error，行数=None
 - index_retry_sz399001: error，行数=None
 - index_fallback_sz399001: ok，行数=1
