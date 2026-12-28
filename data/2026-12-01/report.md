@@ -1,6 +1,6 @@
 # 2026-12-01 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-24T11:21:29.500519+08:00
+状态：partial；抓取时间：2026-12-29T01:36:11.155612+08:00
 
 采集范围：closing_snapshot；采集状态：partial；研究状态：limited
 
@@ -16,32 +16,31 @@
 观察样本仅排除已知一字板，T字/短暂开板不保证成交。实际可交易晋级率与真实策略收益均缺失。
 
 ## 缺失数据
-- 深圳A股成交额交叉核验未通过或不可比较
 - 首板后续跟踪存在历史名单或价格缺失，详见followup
 - limit_up:empty_unverified
 - yesterday_pool:empty_unverified
 - broken:empty_unverified
-- limit_down:error
+- limit_down:empty_unverified
 
 ## 候选股价格覆盖
 {"historical_available": 0, "historical_fetched": 0, "reused": 0, "missing_codes": [], "budget_seconds": 420, "note": "首板优先；历史价格为不复权日线，不能证明实际成交；实时快照仍为未独立核验估算"}
 
 ## 前两交易日首板后续跟踪
-{"rows": 345, "prices_available": 337, "missing_archive_dates": [], "missing_price_codes": ["605288", "605289", "605318", "605358", "605376", "605389", "605398", "605588"], "budget_seconds": 300, "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"}
+{"rows": 345, "prices_available": 335, "missing_archive_dates": [], "missing_price_codes": ["605255", "605287", "605288", "605289", "605318", "605358", "605376", "605389", "605398", "605588"], "budget_seconds": 300, "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"}
 
 ## 市场交叉核验
-{"trade_date": "2026-12-01", "status": "code_coverage_matched", "expected_count": 5581, "observed_count": 5581, "missing_codes": [], "unexpected_codes": [], "duplicate_codes": [], "unavailable_rosters": [], "exchanges": {"sh_main": {"expected": 1700, "observed": 1700, "missing_codes": []}, "sh_star": {"expected": 619, "observed": 619, "missing_codes": []}, "sz": {"expected": 2905, "observed": 2905, "missing_codes": []}, "bj": {"expected": 357, "observed": 357, "missing_codes": []}}, "all_market_verified": false, "note": "官方当前上市名单核对代码覆盖，不独立证明每只行情日期/收盘时点；停牌仍应保留且不能把缺失当平盘", "szse_turnover_check": {"status": "not_comparable", "date_basis": "官方接口请求日期；返回表无独立日期列", "tolerance": 0.005}, "initial_missing_codes": [], "daily_supplement_codes": [], "archived_roster_sources": {"sh_main": "20261201T212457359051+0800/raw/official_roster_sh_main.json", "sh_star": "20261201T212457359051+0800/raw/official_roster_sh_star.json", "sz": "20261201T212457359051+0800/raw/official_roster_sz_retry1.json", "bj": "20261201T212457359051+0800/raw/official_roster_bj.json"}}
+{"trade_date": "2026-12-01", "status": "code_coverage_matched", "expected_count": 5581, "observed_count": 5581, "missing_codes": [], "unexpected_codes": [], "duplicate_codes": [], "unavailable_rosters": [], "exchanges": {"sh_main": {"expected": 1700, "observed": 1700, "missing_codes": []}, "sh_star": {"expected": 619, "observed": 619, "missing_codes": []}, "sz": {"expected": 2905, "observed": 2905, "missing_codes": []}, "bj": {"expected": 357, "observed": 357, "missing_codes": []}}, "all_market_verified": false, "note": "官方当前上市名单核对代码覆盖，不独立证明每只行情日期/收盘时点；停牌仍应保留且不能把缺失当平盘", "szse_turnover_check": {"status": "within_tolerance", "date_basis": "官方接口请求日期；返回表无独立日期列", "tolerance": 0.005, "official_yuan": 1013882950558.3201, "snapshot_yuan": 1012208893308.0, "relative_difference": 0.0016511346298882005}, "initial_missing_codes": [], "daily_supplement_codes": [], "archived_roster_sources": {"sh_main": "20261201T212457359051+0800/raw/official_roster_sh_main.json", "sh_star": "20261201T212457359051+0800/raw/official_roster_sh_star.json", "sz": "20261201T212457359051+0800/raw/official_roster_sz_retry1.json", "bj": "20261201T212457359051+0800/raw/official_roster_bj.json"}}
 
 主观题材三问及新鲜度均待人工证据与评分；总分限制0–15。收益字段待验证买入与第三交易日行情后补充。
 
 ## 接口状态
-- calendar: ok，行数=8797
+- calendar: ok，行数=9040
 - limit_up: empty_unverified，行数=0
 - yesterday_pool: empty_unverified，行数=0
 - broken: empty_unverified，行数=0
-- limit_down: error，行数=None
+- limit_down: empty_unverified，行数=0
 - official_szse_summary: error，行数=None
-- official_szse_summary_retry: error，行数=None
+- official_szse_summary_retry: ok，行数=14
 - price_603306: ok，行数=1
 - price_603316: ok，行数=1
 - price_603319: ok，行数=1
@@ -108,8 +107,6 @@
 - price_605168: ok，行数=1
 - price_605178: ok，行数=1
 - price_605208: ok，行数=1
-- price_605255: ok，行数=1
-- price_605287: ok，行数=1
 - index_sh000001: error，行数=None
 - index_retry_sh000001: error，行数=None
 - index_fallback_sh000001: ok，行数=1
