@@ -1,11 +1,11 @@
 # 2026-11-10 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-24T22:43:48.621637+08:00
+状态：partial；抓取时间：2026-12-29T04:05:23.940072+08:00
 
 采集范围：closing_snapshot；采集状态：partial；研究状态：limited
 
 ## 已验证数据（仅指公开接口指定日期返回值，不代表审计或可成交）
-{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-10T00:00:00.000", "open": 3682.04, "close": 3663.72, "high": 3683.73, "low": 3660.72, "amount": 404865177.0}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-10T00:00:00.000", "open": 11313.32, "close": 11241.54, "high": 11315.53, "low": 11217.01, "amount": 526862998.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-10T00:00:00.000", "open": 2518.44, "close": 2494.4, "high": 2520.01, "low": 2487.56, "amount": 174497586.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-10T00:00:00.000", "close": 2804.55, "source": "中证指数官网", "index_code": "932000"}]}
+{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-10", "open": 3682.04, "close": 3663.72, "high": 3683.73, "low": 3660.72, "volume": 404865177, "amount": 673951893240.3}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-10T00:00:00.000", "open": 11313.32, "close": 11241.54, "high": 11315.53, "low": 11217.01, "amount": 526862998.0}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-10T00:00:00.000", "open": 2518.44, "close": 2494.4, "high": 2520.01, "low": 2487.56, "amount": 174497586.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-10T00:00:00.000", "close": 2804.55, "source": "中证指数官网", "index_code": "932000"}]}
 
 ## 估算值
 {"market": {"up": 4273, "down": 1149, "flat": 158, "turnover_yuan": 1516745141638.0, "records": 5580, "unknown_direction": 0, "unknown_amount": 0, "source": "新浪", "scope": "沪深北候选范围（以官方名单核验结果为准）", "note": "收盘后实时快照汇总；分页完整性和行情日期未获独立验证，可能含停牌平盘"}}
@@ -33,16 +33,14 @@
 主观题材三问及新鲜度均待人工证据与评分；总分限制0–15。收益字段待验证买入与第三交易日行情后补充。
 
 ## 接口状态
-- calendar: ok，行数=8797
+- calendar: ok，行数=9040
 - limit_up: empty_unverified，行数=0
 - yesterday_pool: empty_unverified，行数=0
 - broken: error，行数=None
 - limit_down: error，行数=None
 - official_szse_summary: error，行数=None
 - official_szse_summary_retry: ok，行数=14
-- index_sh000001: error，行数=None
-- index_retry_sh000001: error，行数=None
-- index_fallback_sh000001: ok，行数=1
+- index_sh000001: ok，行数=1
 - index_sz399001: error，行数=None
 - index_retry_sz399001: error，行数=None
 - index_fallback_sz399001: ok，行数=1
