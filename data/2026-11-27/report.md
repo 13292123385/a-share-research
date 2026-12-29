@@ -1,11 +1,11 @@
 # 2026-11-27 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-25T02:49:44.514368+08:00
+状态：partial；抓取时间：2026-12-29T11:00:17.767724+08:00
 
 采集范围：closing_snapshot；采集状态：partial；研究状态：limited
 
 ## 已验证数据（仅指公开接口指定日期返回值，不代表审计或可成交）
-{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-27", "open": 3482.38, "close": 3606.49, "high": 3610.72, "low": 3467.41, "volume": 634626966, "amount": 929777242144.0}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-27", "open": 10121.14, "close": 10814.02, "high": 10814.19, "low": 10075.83, "volume": 761605757, "amount": 1070017207174.68}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-27T00:00:00.000", "open": 2202.82, "close": 2443.96, "high": 2444.6, "low": 2199.23, "amount": 237230124.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-27T00:00:00.000", "close": 2531.8, "source": "中证指数官网", "index_code": "932000"}]}
+{"broken_count": null, "limit_down_count": null, "indices": [{"name": "上证指数", "symbol": "sh000001", "date": "2026-11-27", "open": 3482.38, "close": 3606.49, "high": 3610.72, "low": 3467.41, "volume": 634626966, "amount": 929777242144.2}, {"name": "深证成指", "symbol": "sz399001", "date": "2026-11-27", "open": 10121.14, "close": 10814.02, "high": 10814.19, "low": 10075.83, "volume": 761605757, "amount": 1070017207174.68}, {"name": "创业板指", "symbol": "sz399006", "date": "2026-11-27T00:00:00.000", "open": 2202.82, "close": 2443.96, "high": 2444.6, "low": 2199.23, "amount": 237230124.0}, {"name": "中证2000", "symbol": "csi932000", "date": "2026-11-27T00:00:00.000", "close": 2531.8, "source": "中证指数官网", "index_code": "932000"}]}
 
 ## 估算值
 {"market": {"up": 5382, "down": 181, "flat": 18, "turnover_yuan": 2017282183341.0, "records": 5581, "unknown_direction": 0, "unknown_amount": 0, "source": "新浪", "scope": "沪深北候选范围（以官方名单核验结果为准）", "note": "收盘后实时快照汇总；分页完整性和行情日期未获独立验证，可能含停牌平盘"}}
@@ -18,8 +18,8 @@
 ## 缺失数据
 - limit_up:empty_unverified
 - yesterday_pool:empty_unverified
-- broken:empty_unverified
-- limit_down:empty_unverified
+- broken:error
+- limit_down:error
 
 ## 候选股价格覆盖
 {"historical_available": 0, "historical_fetched": 0, "reused": 0, "missing_codes": [], "budget_seconds": 420, "note": "首板优先；历史价格为不复权日线，不能证明实际成交；实时快照仍为未独立核验估算"}
@@ -33,14 +33,15 @@
 主观题材三问及新鲜度均待人工证据与评分；总分限制0–15。收益字段待验证买入与第三交易日行情后补充。
 
 ## 接口状态
-- calendar: ok，行数=8797
+- calendar: ok，行数=9040
 - limit_up: empty_unverified，行数=0
 - yesterday_pool: empty_unverified，行数=0
-- broken: empty_unverified，行数=0
-- limit_down: empty_unverified，行数=0
+- broken: error，行数=None
+- limit_down: error，行数=None
 - official_szse_summary: error，行数=None
 - official_szse_summary_retry: ok，行数=14
-- index_sh000001: ok，行数=1
+- index_sh000001: error，行数=None
+- index_retry_sh000001: ok，行数=1
 - index_sz399001: ok，行数=1
 - index_sz399006: error，行数=None
 - index_retry_sz399006: error，行数=None
