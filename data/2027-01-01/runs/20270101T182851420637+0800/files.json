@@ -1,0 +1,85 @@
+[
+  {
+    "path": "raw/calendar.csv",
+    "records": 9040,
+    "bytes": 226015,
+    "sha256": "9dfd780dade180e7b25c960ee3e276e6101ebfde079a3ac4e25f24baa853099a",
+    "fields": [
+      "trade_date"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "raw/calendar.json",
+    "records": 9040,
+    "bytes": 479122,
+    "sha256": "d04676d20b168936974264bdf5727f1df7a8d4314dadb53867683cf0a6a755a0",
+    "fields": [
+      "trade_date"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar"
+    ],
+    "origin_runs": [],
+    "provenance": "raw provider adapter result; see sources.json"
+  },
+  {
+    "path": "report.md",
+    "records": null,
+    "bytes": 842,
+    "sha256": "dfa18c03662e4fd6d8d5204d4ffd23edeca11fe2605fb7365aef20fe35779161",
+    "fields": [],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "sources.json",
+    "records": 1,
+    "bytes": 552,
+    "sha256": "f06be4a2c398f92a22c6933daf25c33d3273f7f0df0c4cdab31b3cd56bd2229d",
+    "fields": [
+      "calendar"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  },
+  {
+    "path": "summary.json",
+    "records": 1,
+    "bytes": 480,
+    "sha256": "8376a1ccef6b7334d69bc53ec4e49efcc59414143732885623ab2af2595e2072",
+    "fields": [
+      "calendar_covered",
+      "estimates",
+      "fetched_at",
+      "missing_data",
+      "run_id",
+      "schema_version",
+      "status",
+      "theme",
+      "trade_date",
+      "trading_day",
+      "verified"
+    ],
+    "missing_fields": {},
+    "source_refs": [
+      "calendar"
+    ],
+    "origin_runs": [],
+    "provenance": "derived; reused prices carry origin_run; research-only nulls are intentional"
+  }
+]
