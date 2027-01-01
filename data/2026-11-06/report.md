@@ -1,6 +1,6 @@
 # 2026-11-06 A股收盘复盘
 
-状态：partial；抓取时间：2026-12-26T21:15:10.543132+08:00
+状态：partial；抓取时间：2027-01-01T08:44:31.637982+08:00
 
 采集范围：historical_pools_candidate_prices_indices；采集状态：partial；研究状态：limited
 
@@ -34,7 +34,7 @@
 主观题材三问及新鲜度均待人工证据与评分；总分限制0–15。收益字段待验证买入与第三交易日行情后补充。
 
 ## 接口状态
-- calendar: ok，行数=8797
+- calendar: ok，行数=9040
 - limit_up: empty_unverified，行数=0
 - yesterday_pool: empty_unverified，行数=0
 - broken: error，行数=None
